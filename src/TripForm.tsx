@@ -1,9 +1,8 @@
-import { useRef, useState } from 'react'
+import { useState } from 'react'
 import {
   UsersRound,
   UserRound,
   Heart,
-  ImagePlus,
   Check,
   Trash2,
   Copy,
@@ -23,13 +22,13 @@ import {
   calculate,
   numeric,
   tripSchema,
-  themes,
   modes,
   today,
   upsert,
   packBasics,
 } from './model'
-import { scaleCover } from './export'
+import { CoverPicker } from './CoverPicker'
+import { defaultCover } from './covers'
 import { CurrencyOptions, RateField } from './ExpenseForm'
 import { Sheet, Toggle, Field, Stepper, useWay } from './ui'
 
@@ -41,6 +40,8 @@ function asTemplate(t: Trip): Trip {
     id: uid(),
     demo: false,
     name: '',
+    cover: defaultCover,
+    photo: undefined,
     expenses: [],
     reference: undefined,
     memo: '',
@@ -49,7 +50,7 @@ function asTemplate(t: Trip): Trip {
   }
 }
 export function TripForm({ initial }: { initial: Trip }) {
-  const { book, commit, go, setDay, show, notify } = useWay()
+  const { book, commit, go, setDay, show } = useWay()
   const editing = book.trips.some((x) => x.id === initial.id)
   const [t, set] = useState(initial)
   const [budget, setBudget] = useState(t.budget ? numeric(t.budget) : '')
@@ -61,7 +62,6 @@ export function TripForm({ initial }: { initial: Trip }) {
   const [problem, setProblem] = useState('')
   const [dirty, touch] = useState(false)
   const [imageLoading, load] = useState(false)
-  const picker = useRef<HTMLInputElement>(null)
   function patch(p: Partial<Trip>) {
     touch(true)
     setProblem('')
@@ -211,55 +211,11 @@ export function TripForm({ initial }: { initial: Trip }) {
             }}
           />
         </Field>
-        <div className="spread inline">
-          <b>封面</b>
-          <button className="text-btn inline" type="button" onClick={() => picker.current?.click()}>
-            <ImagePlus size={17} />
-            {imageLoading ? '处理中…' : '选照片'}
-          </button>
-        </div>
-        <div className="covers">
-          {keys(themes).map((c) => (
-            <button
-              key={c}
-              type="button"
-              aria-label={themes[c]}
-              aria-pressed={t.cover === c && !t.photo}
-              onClick={() => patch({ cover: c, photo: undefined })}
-            >
-              <img src={'./covers/' + c + '.webp'} alt="" />
-              {t.cover === c && !t.photo && <Check size={19} />}
-            </button>
-          ))}
-          {t.photo ? (
-            <div className="picked">
-              <img src={t.photo} alt="自己的照片" />
-              <Check size={19} />
-            </div>
-          ) : (
-            <button type="button" aria-label="上传封面" onClick={() => picker.current?.click()}>
-              <ImagePlus size={23} />
-            </button>
-          )}
-        </div>
-        <input
-          ref={picker}
-          type="file"
-          hidden
-          accept="image/*"
-          onChange={async (v) => {
-            const f = v.target.files?.[0]
-            v.target.value = ''
-            if (!f) return
-            load(true)
-            try {
-              patch({ photo: await scaleCover(f) })
-            } catch {
-              notify('照片读取失败，请换一张 JPG 或 PNG')
-            } finally {
-              load(false)
-            }
-          }}
+        <CoverPicker
+          trip={{ ...t, start, end }}
+          patch={patch}
+          loading={imageLoading}
+          setLoading={load}
         />
         {!editing && !t.pack.length && (
           <Toggle

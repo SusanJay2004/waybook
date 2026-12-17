@@ -1,14 +1,6 @@
 import { z } from 'zod'
+import { coverIds, coverPath, defaultCover } from './covers'
 
-export const themes = {
-  rail: '湘南电车',
-  bay: '海湾落日',
-  valley: '雪山秋色',
-  canal: '江南水巷',
-  fuji: '樱花富士',
-  paris: '塞纳河畔',
-  lake: '湖畔春色',
-}
 export const modes = { solo: '独自出发', family: '家人同行', friends: '朋友同行' }
 export const shares = { full: '全额记', split: '多人均分', mine: '已是人均', custom: '自定份额' }
 export const cats = {
@@ -97,7 +89,7 @@ export const packAbroad = [
 ]
 export const keys = <T extends object>(obj: T) => Object.keys(obj) as (keyof T)[]
 export const uid = () => crypto.randomUUID()
-export const cover = (t: Trip) => t.photo || './covers/' + t.cover + '.webp'
+export const cover = (t: Trip) => t.photo || coverPath(t.cover)
 export const pad = (n: number) => String(n).padStart(2, '0')
 export const today = () => {
   const d = new Date()
@@ -216,7 +208,7 @@ export const tripSchema = z
     end: date,
     people: group,
     mode: z.enum(keys(modes)),
-    cover: z.enum(keys(themes)),
+    cover: z.enum(coverIds).default(defaultCover),
     photo: z
       .string()
       .max(1200000)
@@ -266,7 +258,7 @@ export function newTrip(): Trip {
     mode: 'solo',
     people: 1,
     budget: 0,
-    cover: 'rail',
+    cover: defaultCover,
     currency: 'CNY',
     rate: '1',
     memo: '',

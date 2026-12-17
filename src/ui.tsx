@@ -264,12 +264,13 @@ export function Sheet({
   useEffect(() => {
     const d = ref.current!
     const scroll = window.scrollY
+    const overflow = document.body.style.overflow
     document.body.style.overflow = 'hidden'
     d.showModal()
     d.focus({ preventScroll: true })
     return () => {
       d.close()
-      document.body.style.overflow = ''
+      document.body.style.overflow = overflow
       window.scrollTo(0, scroll)
     }
   }, [])
@@ -281,6 +282,7 @@ export function Sheet({
       aria-label={title}
       onCancel={(e) => {
         e.preventDefault()
+        e.stopPropagation()
         dismiss()
       }}
       onClick={(e) => {

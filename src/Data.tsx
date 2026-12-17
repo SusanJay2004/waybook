@@ -182,7 +182,7 @@ export function SettingsSheet() {
             估算和均分均以分为精度，折成人民币时按原币总价与汇率计算后四舍五入。若有人承担尾差，请改用「自定份额」。
           </p>
         </details>
-        <small className="version">沿途 · WAYBOOK　1.0　·　离线旅行账本</small>
+        <small className="version">沿途 · WAYBOOK　1.1　·　离线旅行账本</small>
       </div>
     </Sheet>
   )

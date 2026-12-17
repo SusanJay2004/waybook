@@ -42,6 +42,7 @@ import { QuickSheet } from './QuickSheet'
 import './style.css'
 import './forms.css'
 import './night.css'
+import './covers.css'
 
 const pages = [
   { key: 'ledger', title: '账本', icon: BookOpen },

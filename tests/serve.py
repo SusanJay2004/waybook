@@ -4,7 +4,7 @@ from urllib.parse import urlsplit
 
 root=(Path(__file__).resolve().parent.parent/'dist').resolve()
 class Preview(SimpleHTTPRequestHandler):
-    extensions_map={**SimpleHTTPRequestHandler.extensions_map,'.svg':'image/svg+xml','.webmanifest':'application/manifest+json','.js':'text/javascript'}
+    extensions_map={**SimpleHTTPRequestHandler.extensions_map,'.svg':'image/svg+xml','.webmanifest':'application/manifest+json','.js':'text/javascript','.webp':'image/webp'}
     def translate_path(self,path):
         path=urlsplit(path).path.removeprefix('/waybook/').lstrip('/')
         target=(root/path).resolve()

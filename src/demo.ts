@@ -4,6 +4,7 @@ import { blank, newTrip, shift, type Plan, type Cat, type Trip } from './model'
 export function sample(): Trip {
   const t: Trip = {
     ...newTrip(),
+    cover: 'rail',
     id: 'example',
     demo: true,
     name: '镰仓海岸漫游',
