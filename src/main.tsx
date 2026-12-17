@@ -41,6 +41,7 @@ import { Scan, Transfer } from './Scan'
 import { QuickSheet } from './QuickSheet'
 import './style.css'
 import './forms.css'
+import './night.css'
 
 const pages = [
   { key: 'ledger', title: '账本', icon: BookOpen },
@@ -195,8 +196,12 @@ function App({ first }: { first: RecordState }) {
   const [chosen, setPage] = useState<Page>(empty ? 'trips' : 'ledger')
   const page = empty ? 'trips' : chosen
   const [day, dayChange] = useState(defaultDay(t))
-  const [panel, show] = useState<Panel | null>(null)
+  const [panel, setPanel] = useState<Panel | null>(null)
   const [toast, setToast] = useState<{ text: string; undo?: () => void; key: number }>()
+  const show = useCallback((next: Panel | null) => {
+    if (next) setToast(undefined)
+    setPanel(next)
+  }, [])
   const timer = useRef<number>(0)
   const busy = useRef(false)
   const { ready, upgrade } = useOffline()

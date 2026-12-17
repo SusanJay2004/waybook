@@ -1,0 +1,194 @@
+.appearance .segments button {
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --ink: #f2f5ed;
+  --paper: #101e20;
+  --white: #192c2f;
+  --line: #304244;
+  --green: #7edac0;
+  --forest: #a1e5cd;
+  --muted: #a6b7b6;
+  --soft: #22373a;
+  --wash: #203f3c;
+  --warn: #ffb585;
+  --rose: #ff9f91;
+  --shadow: 0 4px 15px #03131325;
+  --solid: #1a806c;
+}
+[data-theme='dark'] body {
+  background: var(--paper) !important;
+}
+[data-theme='dark'] .top-bar {
+  background-color: var(--paper);
+  border-color: var(--line);
+}
+[data-theme='dark'] .logo b,
+[data-theme='dark'] .tools,
+[data-theme='dark'] .icon-btn,
+[data-theme='dark'] .field > span,
+[data-theme='dark'] .form-pad > b,
+[data-theme='dark'] .segments button,
+[data-theme='dark'] .circle {
+  color: var(--ink);
+}
+[data-theme='dark'] .side-link,
+[data-theme='dark'] .ledger-tools,
+[data-theme='dark'] .saved-line,
+[data-theme='dark'] .unit,
+[data-theme='dark'] .plan-summary p,
+[data-theme='dark'] .title-input button,
+[data-theme='dark'] .categories button {
+  color: var(--muted);
+  border-color: var(--line);
+}
+[data-theme='dark'] .mini-trip,
+[data-theme='dark'] .ticket,
+[data-theme='dark'] .day,
+[data-theme='dark'] .ring > div,
+[data-theme='dark'] .stepper,
+[data-theme='dark'] .menu,
+[data-theme='dark'] .mode-select button,
+[data-theme='dark'] .covers button,
+[data-theme='dark'] .picked,
+[data-theme='dark'] .bill-sheet,
+[data-theme='dark'] dialog,
+[data-theme='dark'] .sheet-head,
+[data-theme='dark'] .bill-sheet .sheet-head,
+[data-theme='dark'] .arrow {
+  background: var(--white);
+  border-color: var(--line);
+}
+[data-theme='dark'] .day {
+  color: #becfca;
+}
+[data-theme='dark'] .art {
+  background-blend-mode: normal;
+}
+[data-theme='dark'] .art:after {
+  pointer-events: none;
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #0a192916;
+}
+[data-theme='dark'] .art-title,
+[data-theme='dark'] .art-info,
+[data-theme='dark'] .tag {
+  position: relative;
+  z-index: 1;
+}
+[data-theme='dark'] .edit-cover {
+  z-index: 1;
+}
+[data-theme='dark'] .mobile-nav {
+  background: #17292bf5;
+  border-color: var(--line);
+}
+[data-theme='dark'] .mobile-nav button:not(.nav-active, .fab) {
+  color: var(--muted);
+}
+[data-theme='dark'] .mobile-nav .fab {
+  box-shadow: 0 0 0 5px #17292b;
+  background: #16957b;
+}
+[data-theme='dark'] .report-stats,
+[data-theme='dark'] .trip-totals,
+[data-theme='dark'] .selected,
+[data-theme='dark'] .keypad .save-key,
+[data-theme='dark'] .primary,
+[data-theme='dark'] .plan-type .pill[aria-pressed='true'],
+[data-theme='dark'] .day.current,
+[data-theme='dark'] .box.on,
+[data-theme='dark'] .covers img + svg,
+[data-theme='dark'] .stop.done .timeline-icon span {
+  background: var(--solid);
+  color: white;
+  border-color: transparent;
+}
+[data-theme='dark'] .badge {
+  color: color-mix(in srgb, var(--tint) 68%, white);
+  background: color-mix(in srgb, var(--tint) 17%, var(--white));
+}
+[data-theme='dark'] .categories button[aria-pressed='true'] .badge {
+  background: var(--tint);
+  color: white;
+}
+[data-theme='dark'] .categories button[aria-pressed='true'] {
+  color: var(--green);
+}
+[data-theme='dark'] .track,
+[data-theme='dark'] .box:not(.on),
+[data-theme='dark'] .sheet-head .circle {
+  background: var(--line);
+}
+[data-theme='dark'] .route-preview,
+[data-theme='dark'] .pack-link span,
+[data-theme='dark'] .forecast,
+[data-theme='dark'] .timeline-icon span,
+[data-theme='dark'] .new-link,
+[data-theme='dark'] .notice,
+[data-theme='dark'] .status,
+[data-theme='dark'] .mode-select button[aria-pressed='true'],
+[data-theme='dark'] .keypad .operator {
+  background: var(--wash);
+  color: var(--forest);
+}
+[data-theme='dark'] .mode-select button[aria-pressed='true'] {
+  border-color: var(--green);
+}
+[data-theme='dark'] .watch button,
+[data-theme='dark'] .skip,
+[data-theme='dark'] .memo,
+[data-theme='dark'] .field-error,
+[data-theme='dark'] .try-note {
+  background: #3b332a;
+  color: #f9c796;
+}
+[data-theme='dark'] .segments,
+[data-theme='dark'] .title-input,
+[data-theme='dark'] input:not([type='file']),
+[data-theme='dark'] textarea,
+[data-theme='dark'] select {
+  background-color: #132326;
+  border-color: var(--line);
+  color: var(--ink);
+}
+[data-theme='dark'] .select-link select,
+[data-theme='dark'] .title-input input:not([type='file']) {
+  background: none;
+  color: inherit;
+}
+[data-theme='dark'] .segments button[aria-pressed='true'] {
+  color: var(--green);
+  background: #284345;
+}
+[data-theme='dark'] .keypad .digit {
+  background: #2b4144;
+}
+[data-theme='dark'] .toast {
+  background: #275c51;
+}
+[data-theme='dark'] .stepper input:not([type='file']) {
+  background: transparent;
+}
+@media (hover: hover) {
+  [data-theme='dark'] .icon-btn:hover,
+  [data-theme='dark'] .desktop-nav button:hover,
+  [data-theme='dark'] .circle:hover,
+  [data-theme='dark'] .day:not(.current):hover,
+  [data-theme='dark'] .pill:hover {
+    background: var(--wash);
+    color: var(--forest);
+  }
+  [data-theme='dark'] .primary:hover,
+  [data-theme='dark'] .keypad button:hover {
+    background: #156652;
+    color: white;
+  }
+}

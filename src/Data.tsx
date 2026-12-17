@@ -28,6 +28,7 @@ import { dates, today, sum, money, type Trip } from './model'
 import { backup, readFile, postcard, memo, csv, download, sendFile, getFile } from './export'
 import { mergeBooks, snapshots, type RecordState } from './store'
 import { sample } from './demo'
+import { ThemeSelect } from './theme'
 
 export function MenuItem({
   icon: Icon,
@@ -144,6 +145,7 @@ export function SettingsSheet() {
             记录只在当前设备的这个应用里。不会自动同步。请先添加到主屏幕，再从桌面打开并导入。换手机、删应用或清理网站数据前，请先备份。备份含明文账目，请妥善保存。
           </span>
         </div>
+        <ThemeSelect />
         <div className="menu">
           <MenuItem icon={PlusSquare} title="安装到 iPhone" action={() => show({ type: 'install' })} />
           {!book.trips.some((t) => t.id === 'example') && (
