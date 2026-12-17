@@ -28,10 +28,25 @@ for (let i = 0; i < pictures.length; i += batch) {
   })
 }
 
+// Stamp the HTML and service worker with the same content fingerprint. Ignore
+// a previous stamp so re-running this script on the same dist is deterministic.
 const worker = readFileSync('scripts/worker.js', 'utf8')
-  .replace('__FILES__', JSON.stringify(files))
-  .replace('__PACKS__', JSON.stringify(packs))
-const hash = createHash('sha256').update(worker)
-for (const p of files) hash.update(p).update(readFileSync('dist/' + p))
-writeFileSync('dist/sw.js', worker.replace('__REV__', hash.digest('hex').slice(0, 12)))
+const html = readFileSync('dist/index.html', 'utf8').replace(/ data-build="[^"]*"/, '')
+const digest = (data) => createHash('sha256').update(data).digest('hex')
+const manifest = files.map((path) => [
+  path,
+  digest(path === './index.html' ? html : readFileSync('dist/' + path)),
+])
+const revision = digest(worker + JSON.stringify([manifest, packs])).slice(0, 16)
+const stamped = html.replace('<html ', '<html data-build="' + revision + '" ')
+if (html === stamped) throw Error('Missing application root')
+manifest.find(([path]) => path === './index.html')[1] = digest(stamped)
+writeFileSync('dist/index.html', stamped)
+writeFileSync(
+  'dist/sw.js',
+  worker
+    .replace('__REV__', revision)
+    .replace('__FILES__', JSON.stringify(manifest))
+    .replace('__PACKS__', JSON.stringify(packs)),
+)
 writeFileSync('dist/.nojekyll', '')

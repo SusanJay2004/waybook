@@ -1,6 +1,7 @@
 """Exercise an offline cover gallery. Use only generated test trips and sample art."""
 import argparse
 import hashlib
+import json
 import threading
 from pathlib import Path
 
@@ -215,7 +216,7 @@ def run():
     expect(page.locator('dialog')).to_have_count(0)
     assert 'newyork.webp' in photo_src()
     btn('设置与数据')
-    expect(page.locator('.version')).to_contain_text('1.1')
+    expect(page.locator('.version')).to_contain_text(json.loads(Path('package.json').read_text())['version'])
     btn('关闭')
     assert not errors, errors
     print('PASS default, hints, search, regions, favorites, shuffle, cancel, apply, photo, restore, persist', flush=True)

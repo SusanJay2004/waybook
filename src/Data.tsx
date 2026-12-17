@@ -29,6 +29,18 @@ import { backup, readFile, postcard, memo, csv, download, sendFile, getFile } fr
 import { mergeBooks, snapshots, type RecordState } from './store'
 import { sample } from './demo'
 import { ThemeSelect } from './theme'
+import { version } from '../package.json'
+import type { UpdateStatus } from './useOffline'
+
+const updateLabel: Record<UpdateStatus, string> = {
+  unsupported: '当前环境不支持自动更新',
+  checking: '正在检查更新…',
+  downloading: '正在准备离线资源…',
+  current: '已开启自动更新',
+  pending: '新版已就绪，关闭此页后自动切换',
+  offline: '联网后自动检查更新',
+  retry: '更新未完成，稍后自动重试',
+}
 
 export function MenuItem({
   icon: Icon,
@@ -55,7 +67,7 @@ export function MenuItem({
 const backupFile = (list: Trip[], name = '沿途') =>
   getFile(name + '-' + today() + '.json', backup(list), 'application/json')
 export function SettingsSheet() {
-  const { show, notify, book, ready, upgrade, commit } = useWay()
+  const { show, notify, book, ready, phase, commit } = useWay()
   const input = useRef<HTMLInputElement>(null)
   const [busy, setBusy] = useState(false)
   const file = async (f: File) => {
@@ -78,14 +90,12 @@ export function SettingsSheet() {
           <div className="grow">
             <b>本机保存 · {real.length} 趟个人旅行</b>
             <small>{ready ? '离线资源已就绪' : '离线资源尚未就绪，请保持联网再试'}</small>
+            <small className="update-status" role="status">
+              v{version} · {updateLabel[phase]}
+            </small>
           </div>
           {ready && <Check size={18} />}
         </div>
-        {upgrade && (
-          <button className="primary wide" onClick={upgrade}>
-            更新到新版本
-          </button>
-        )}
         <div className="menu">
           <MenuItem
             icon={ScanLine}
@@ -182,7 +192,7 @@ export function SettingsSheet() {
             估算和均分均以分为精度，折成人民币时按原币总价与汇率计算后四舍五入。若有人承担尾差，请改用「自定份额」。
           </p>
         </details>
-        <small className="version">沿途 · WAYBOOK　1.1　·　离线旅行账本</small>
+        <small className="version">沿途 · WAYBOOK　{version}　·　离线旅行账本</small>
       </div>
     </Sheet>
   )

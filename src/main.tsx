@@ -31,6 +31,7 @@ import {
   today,
 } from './model'
 import { load, save, bus, type RecordState } from './store'
+import { resumeView, useOffline } from './useOffline'
 import { Context, Sheet, DebtList, Logo, type Panel, type Page, type Actions, type Notify } from './ui'
 import { TripForm, BudgetForm } from './TripForm'
 import { ExpenseForm } from './ExpenseForm'
@@ -119,49 +120,6 @@ function Offline({ children }: { children: ReactNode }) {
     </>
   )
 }
-function useOffline() {
-  const [ready, setReady] = useState(false)
-  const [waiting, setWorker] = useState<ServiceWorker>()
-  useEffect(() => {
-    if (!('serviceWorker' in navigator) || !import.meta.env.PROD) return
-    let upgrade = false
-    navigator.serviceWorker
-      .register('./sw.js', { scope: './', updateViaCache: 'none' })
-      .then((reg) => {
-        if (reg.waiting) setWorker(reg.waiting)
-        reg.addEventListener('updatefound', () => {
-          const installing = reg.installing
-          installing?.addEventListener('statechange', () => {
-            if (installing.state === 'installed' && navigator.serviceWorker.controller)
-              setWorker(installing)
-          })
-        })
-        navigator.serviceWorker.addEventListener('controllerchange', () => {
-          if (upgrade) window.location.reload()
-          setReady(true)
-        })
-        navigator.serviceWorker.ready.then(() => setReady(!!navigator.serviceWorker.controller))
-        const check = () => {
-          if (!document.hidden && navigator.onLine) reg.update().catch(() => {})
-        }
-        window.addEventListener('online', check)
-        document.addEventListener('visibilitychange', check)
-        document.addEventListener('waybook-update', () => {
-          upgrade = true
-        })
-      })
-      .catch(() => setReady(false))
-  }, [])
-  return {
-    ready,
-    upgrade: waiting
-      ? () => {
-          document.dispatchEvent(new Event('waybook-update'))
-          waiting.postMessage('upgrade')
-        }
-      : undefined,
-  }
-}
 function Message({ text, undo, close }: { text: string; undo?: () => void; close: () => void }) {
   const [parent, set] = useState<Element>(document.body)
   useEffect(() => {
@@ -194,9 +152,13 @@ function App({ first }: { first: RecordState }) {
   const book = record.book
   const t = book.trips.find((i) => i.id === book.active) || book.trips[0] || fallback
   const empty = !book.trips.length
-  const [chosen, setPage] = useState<Page>(empty ? 'trips' : 'ledger')
+  const [resume] = useState(() => resumeView(t))
+  const [chosen, setPage] = useState<Page>(resume?.page ?? (empty ? 'trips' : 'ledger'))
   const page = empty ? 'trips' : chosen
-  const [day, dayChange] = useState(defaultDay(t))
+  const [day, dayChange] = useState(resume?.day ?? defaultDay(t))
+  useEffect(() => {
+    if (resume) window.scrollTo(0, resume.y)
+  }, [resume])
   const [panel, setPanel] = useState<Panel | null>(null)
   const [toast, setToast] = useState<{ text: string; undo?: () => void; key: number }>()
   const show = useCallback((next: Panel | null) => {
@@ -205,7 +167,7 @@ function App({ first }: { first: RecordState }) {
   }, [])
   const timer = useRef<number>(0)
   const busy = useRef(false)
-  const { ready, upgrade } = useOffline()
+  const { ready, phase } = useOffline(!!panel || !!toast, busy, { trip: t.id, page, day })
   const notify: Notify = useCallback((text, undo) => {
     clearTimeout(timer.current)
     setToast({ text, undo, key: Date.now() })
@@ -352,7 +314,7 @@ function App({ first }: { first: RecordState }) {
     expense,
     addPlan,
     ready,
-    upgrade,
+    phase,
   }
   const tabs = pages.map(({ title, key, icon: Icon }) => (
     <button
@@ -402,7 +364,6 @@ function App({ first }: { first: RecordState }) {
               onClick={() => show({ type: 'settings' })}
             >
               <Settings2 size={21} />
-              {upgrade && <i />}
             </button>
             {page !== 'trips' && (
               <button className="primary top-add" type="button" onClick={() => expense()}>

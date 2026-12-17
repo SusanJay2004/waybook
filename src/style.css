@@ -291,18 +291,6 @@ button.inline {
 .arrow {
   display: none;
 }
-.config {
-  position: relative;
-}
-.config i {
-  position: absolute;
-  right: 1px;
-  top: 1px;
-  width: 9px;
-  height: 9px;
-  background: #f19a44;
-  border-radius: 50%;
-}
 .mobile-nav {
   background: rgba(255, 255, 253, 0.965);
   backdrop-filter: blur(18px);

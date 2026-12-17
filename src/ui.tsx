@@ -54,6 +54,7 @@ import {
 } from './model'
 import { palette } from './export'
 import type { RecordState } from './store'
+import type { UpdateStatus } from './useOffline'
 
 export type Page = 'ledger' | 'agenda' | 'report' | 'trips'
 export type Panel =
@@ -98,7 +99,7 @@ export type Actions = {
   expense: (date?: string, link?: string) => void
   addPlan: (date?: string) => void
   ready: boolean
-  upgrade?: () => void
+  phase: UpdateStatus
 }
 export const Context = createContext<Actions | null>(null)
 export const useWay = () => useContext(Context)!
