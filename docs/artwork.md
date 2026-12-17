@@ -1,0 +1,28 @@
+# 沿途的七张旅行封面
+
+由内置 ImageGen 工具生成，原始构图提示词如下。项目使用的图片已经压缩并保存在 public/covers 下，不会在 App 运行时请求图片服务。图标为单独绘制的矢量图形。
+
+## rail.webp
+
+Use case: illustration-story
+Create a single stunning landscape edge-to-edge Japanese railway travel poster illustration, wide aspect ratio 2.55:1. NO TEXT whatsoever. An iconic green and buttercream vintage two-car Enoden train seen from the front and side at a seaside level crossing on the RIGHT third of the frame on a sunny bright afternoon. Rails sweep across the lower right, power poles above train, intense blue turquoise sparkling sea across the lower left, distant tiny Enoshima island and low headland, frothy white surf, fencing, a few little rich green bushes and pink hydrangea flowers along bottom edge. A yellow and black striped railway crossing signal on the right, delicate overhead catenary wires in the right sky. Several tiny white seagulls. Gorgeous towering white cumulus clouds on the far right. A wide sky of soft pale clear cyan blue, kept LIGHT, extremely open and simple on the LEFT HALF for typography I will overlay later. Horizon at 55 percent down the image. The train is the hero, entirely within right half and between 25 and 86 percent height; lively perspective receding towards center. Art-directed Japanese summer nostalgia travel print, hand-painted crisp cel gouache and screen print, subtly grainy printed pigments, bright turquoise water with glints, deep pine and emerald greens, warm creamy whites, little sunlit yellow accents. Intentional graphic forms, beautifully detailed, uplifting, charming, professional limited edition artwork. Full bleed artwork only, NO matting, NO border, NO type, NO words, numbers, signage, logos, no humans, no watermark. NOT a mockup.
+
+## bay.webp · valley.webp · canal.webp
+
+Use case: illustration-story
+A single vertical travel poster contact sheet made from EXACTLY THREE equally tall horizontal panorama illustrations stacked vertically. Each strip is a separate full-width 2.5:1 picture occupying exactly one third of the canvas, sharp horizontal cuts at 1/3 and 2/3. NO gaps, NO frames, no graphics, NO text, NO humans. Canvas overall portrait 4:5. 
+Unified style: Stunning art-directed nostalgic Japanese and Chinese travel posters, hand-painted with crisp cel gouache and screen print, subtly grainy printed pigments, brilliant colors, rich sunlit warm details. Intentional graphic forms, beautifully detailed, uplifting, charming, professional limited edition landscape prints. Each composition follows a rule: keep TOP LEFT of each scene open, soft pastel sky for overlaying title later; main subject on RIGHT, lower half across entire width beautifully detailed.
+TOP strip: Coastal northern China sunset in Dalian. Gorgeous peach pink sky with soft lilac clouds, blue bay, silhouette of distant city and hills, dramatic sweeping suspension bridge over the sea receding to center, white lighthouse with vivid red top on rocky point foreground on RIGHT, little gulls, a tiny sailboat, pink flowers. 
+MIDDLE strip: Jiuzhaigou national park in autumn in China. Glorious golden and vermilion trees across lower-right and center framing sparkling turquoise glassy lake, angular snow-capped mountains on right, sunlight, pale mint skies, small wooden walkway along water, reflections. 
+BOTTOM strip: Traditional picturesque Chinese water town, Jiangnan. Warm creamy misty peach sky with distant mountains, small ancient white houses with ink-dark upturned tile roofs and red lanterns and willow trees on RIGHT side of a canal, arched stone bridge, small wooden boat to the left casting soft reflection in teal water and green leaves.
+No words, no characters, no lines between pictures. Three equal landscape panels only.
+
+## fuji.webp · paris.webp · lake.webp
+
+Use case: illustration-story
+A single vertical travel poster contact sheet made from EXACTLY THREE equally tall horizontal panorama illustrations stacked vertically. Each strip is a separate full-width 2.5:1 picture occupying exactly one third of the canvas, sharp horizontal cuts at 1/3 and 2/3. NO gaps, NO frames, no graphics, NO text, NO humans. Canvas overall portrait 4:5. 
+Unified style: Stunning art-directed nostalgic Japanese and Chinese travel posters, hand-painted with crisp cel gouache and screen print, subtly grainy printed pigments, brilliant colors, rich sunlit warm details. Intentional graphic forms, beautifully detailed, uplifting, charming, professional limited edition landscape prints. Each composition follows a rule: keep TOP LEFT of each scene open, soft pastel sky for overlaying title later; main subject on RIGHT, lower half across entire width beautifully detailed.
+TOP strip: Japan, iconic Fuji mountain with snow on its blue crown on the RIGHT and a vivid red pagoda among delicate pink spring cherry trees at far right. Soft pale powder blue sky, a low little town and a clear blue lake, scattered cherry petals floating by.
+MIDDLE strip: A Paris street seen from above across the Seine. Eiffel tower in warm dark brown on the RIGHT, creamy limestone Parisian apartment rooftops with tiny mansards in muted blues, street cafes along the lower edge and tiny red car, trailing autumn trees and warm buttery pastel yellow sunlight and cotton clouds above. 
+BOTTOM strip: North China, a peaceful traditional red Chinese temple pavilion with ornate deep green tiled roof, on RIGHT edge of a peaceful lake, weeping green willows and pink lotus flowers right foreground, a small boat and arched stone bridge, distant mountains in the mist, fresh icy pale mint sky, soft morning light.
+No words, no characters, no lines between pictures. Three equal landscape panels only.
