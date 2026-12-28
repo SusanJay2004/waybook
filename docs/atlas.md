@@ -1,292 +1,78 @@
-# 旅行封面图库
+# 目的地图鉴
 
-新旅程从 [在路上](../public/covers/depart.webp) 出发。108 张目的地插画可按以下名称直接选用，也可用国家、城市、地标、常用别名、拼音或英文搜索。图名下的小字说明画面内容，搜索更小的地名时可能会推荐同一地区的代表风景。
+[返回沿途](../README.md)　·　[打开应用](https://susanjay2004.github.io/waybook/)　·　[经典系列与创作说明](artwork.md)
 
-- **中国**　[北京](../public/covers/beijing.webp)、[上海](../public/covers/shanghai.webp)、[广州](../public/covers/guangzhou.webp)、[深圳](../public/covers/shenzhen.webp)、[香港](../public/covers/hongkong.webp)、[澳门](../public/covers/macau.webp)、[台湾](../public/covers/taiwan.webp)、[大连](../public/covers/dalian.webp)、[成都](../public/covers/chengdu.webp)、[九寨沟](../public/covers/jiuzhaigou.webp)、[杭州](../public/covers/hangzhou.webp)、[重庆](../public/covers/chongqing.webp)、[西安](../public/covers/xian.webp)、[新疆](../public/covers/xinjiang.webp)、[西藏](../public/covers/tibet.webp)、[云南](../public/covers/yunnan.webp)、[桂林](../public/covers/guilin.webp)、[三亚](../public/covers/sanya.webp)、[南京](../public/covers/nanjing.webp)、[苏州](../public/covers/suzhou.webp)、[青岛](../public/covers/qingdao.webp)、[厦门](../public/covers/xiamen.webp)、[哈尔滨](../public/covers/harbin.webp)、[长沙](../public/covers/changsha.webp)、[嘉兴](../public/covers/jiaxing.webp)、[上饶](../public/covers/shangrao.webp)、[景德镇](../public/covers/jingdezhen.webp)、[南昌](../public/covers/nanchang.webp)、[济南](../public/covers/jinan.webp)、[徐州](../public/covers/xuzhou.webp)
-- **日本**　[东京](../public/covers/tokyo.webp)、[大阪](../public/covers/osaka.webp)、[北海道](../public/covers/hokkaido.webp)、[京都](../public/covers/kyoto.webp)、[冲绳](../public/covers/okinawa.webp)、[奈良](../public/covers/nara.webp)
-- **亚洲其他目的地**　[首尔](../public/covers/seoul.webp)、[曼谷](../public/covers/bangkok.webp)、[新加坡](../public/covers/singapore.webp)、[吉隆坡](../public/covers/kualalumpur.webp)、[巴厘岛](../public/covers/bali.webp)、[普吉岛](../public/covers/phuket.webp)、[越南](../public/covers/vietnam.webp)、[印度](../public/covers/india.webp)、[马尔代夫](../public/covers/maldives.webp)、[迪拜](../public/covers/dubai.webp)、[土耳其](../public/covers/turkey.webp)、[尼泊尔](../public/covers/nepal.webp)、[清迈](../public/covers/thailand.webp)、[斯里兰卡](../public/covers/srilanka.webp)
-- **欧洲**　[英国](../public/covers/uk.webp)、[爱尔兰](../public/covers/ireland.webp)、[法国](../public/covers/france.webp)、[荷兰](../public/covers/netherlands.webp)、[比利时](../public/covers/belgium.webp)、[德国](../public/covers/germany.webp)、[瑞士](../public/covers/switzerland.webp)、[奥地利](../public/covers/austria.webp)、[卢森堡](../public/covers/luxembourg.webp)、[摩纳哥](../public/covers/monaco.webp)、[列支敦士登](../public/covers/liechtenstein.webp)、[意大利](../public/covers/italy.webp)、[挪威](../public/covers/norway.webp)、[瑞典](../public/covers/sweden.webp)、[丹麦](../public/covers/denmark.webp)、[芬兰](../public/covers/finland.webp)、[冰岛](../public/covers/iceland.webp)、[爱沙尼亚](../public/covers/estonia.webp)、[西班牙](../public/covers/spain.webp)、[葡萄牙](../public/covers/portugal.webp)、[希腊](../public/covers/greece.webp)、[捷克](../public/covers/czechia.webp)、[匈牙利](../public/covers/hungary.webp)、[克罗地亚](../public/covers/croatia.webp)、[拉脱维亚](../public/covers/latvia.webp)、[立陶宛](../public/covers/lithuania.webp)、[波兰](../public/covers/poland.webp)、[斯洛文尼亚](../public/covers/slovenia.webp)、[俄罗斯](../public/covers/russia.webp)、[梵蒂冈](../public/covers/vatican.webp)
-- **美洲**　[纽约](../public/covers/newyork.webp)、[洛杉矶](../public/covers/losangeles.webp)、[旧金山](../public/covers/sanfrancisco.webp)、[芝加哥](../public/covers/chicago.webp)、[拉斯维加斯](../public/covers/lasvegas.webp)、[夏威夷](../public/covers/hawaii.webp)、[加拿大](../public/covers/canada.webp)、[西雅图](../public/covers/seattle.webp)、[波士顿](../public/covers/boston.webp)、[华盛顿](../public/covers/washington.webp)、[迈阿密](../public/covers/miami.webp)、[温哥华](../public/covers/vancouver.webp)、[墨西哥](../public/covers/mexico.webp)、[巴西](../public/covers/brazil.webp)、[秘鲁](../public/covers/peru.webp)、[阿根廷](../public/covers/argentina.webp)、[智利](../public/covers/chile.webp)、[古巴](../public/covers/cuba.webp)
-- **大洋洲**　[澳大利亚](../public/covers/australia.webp)、[墨尔本](../public/covers/melbourne.webp)、[新西兰](../public/covers/newzealand.webp)、[斐济](../public/covers/fiji.webp)
-- **非洲**　[埃及](../public/covers/egypt.webp)、[摩洛哥](../public/covers/morocco.webp)、[南非](../public/covers/southafrica.webp)、[肯尼亚](../public/covers/kenya.webp)、[坦桑尼亚](../public/covers/tanzania.webp)、[毛里求斯](../public/covers/mauritius.webp)
+![杭州、北海道、挪威](assets/atlas.jpg)
 
-## 绘制说明
+沿途收录 **108 张目的地插画**。在「新建旅程 → 搜索封面」中输入地名、地标、拼音或英文即可查找。在本页点任意一幅插画可单独查看。
 
-由内置 ImageGen 工具绘制的系列旅行海报，经裁切与 WebP 压缩后随应用离线使用。实际图像在 [public/covers](../public/covers) 中。地标为艺术化描绘，经典系列另见 [原版封面设计说明](artwork.md)。
+[中国 30](#中国)　·　[亚洲其他地区 20](#亚洲其他地区)　·　[欧洲 30](#欧洲)　·　[美洲 18](#美洲)　·　[大洋洲 4](#大洋洲)　·　[非洲 6](#非洲)
 
-## 默认封面
+## 中国
 
-`depart.webp`
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="../public/covers/beijing.webp"><img src="../public/covers/beijing.webp" width="292" alt="北京，故宫"></a><br><strong>北京</strong>　故宫 | <a href="../public/covers/shanghai.webp"><img src="../public/covers/shanghai.webp" width="292" alt="上海，外滩"></a><br><strong>上海</strong>　外滩 | <a href="../public/covers/guangzhou.webp"><img src="../public/covers/guangzhou.webp" width="292" alt="广州，珠江与广州塔"></a><br><strong>广州</strong>　珠江与广州塔 |
+| <a href="../public/covers/shenzhen.webp"><img src="../public/covers/shenzhen.webp" width="292" alt="深圳，深圳湾"></a><br><strong>深圳</strong>　深圳湾 | <a href="../public/covers/hongkong.webp"><img src="../public/covers/hongkong.webp" width="292" alt="香港，维多利亚港"></a><br><strong>香港</strong>　维多利亚港 | <a href="../public/covers/macau.webp"><img src="../public/covers/macau.webp" width="292" alt="澳门，大三巴"></a><br><strong>澳门</strong>　大三巴 |
+| <a href="../public/covers/taiwan.webp"><img src="../public/covers/taiwan.webp" width="292" alt="台湾，台北 101"></a><br><strong>台湾</strong>　台北 101 | <a href="../public/covers/dalian.webp"><img src="../public/covers/dalian.webp" width="292" alt="大连，星海湾"></a><br><strong>大连</strong>　星海湾 | <a href="../public/covers/chengdu.webp"><img src="../public/covers/chengdu.webp" width="292" alt="成都，熊猫茶舍"></a><br><strong>成都</strong>　熊猫茶舍 |
+| <a href="../public/covers/jiuzhaigou.webp"><img src="../public/covers/jiuzhaigou.webp" width="292" alt="九寨沟，彩林碧水"></a><br><strong>九寨沟</strong>　彩林碧水 | <a href="../public/covers/hangzhou.webp"><img src="../public/covers/hangzhou.webp" width="292" alt="杭州，西湖"></a><br><strong>杭州</strong>　西湖 | <a href="../public/covers/chongqing.webp"><img src="../public/covers/chongqing.webp" width="292" alt="重庆，洪崖洞"></a><br><strong>重庆</strong>　洪崖洞 |
+| <a href="../public/covers/xian.webp"><img src="../public/covers/xian.webp" width="292" alt="西安，钟楼"></a><br><strong>西安</strong>　钟楼 | <a href="../public/covers/xinjiang.webp"><img src="../public/covers/xinjiang.webp" width="292" alt="新疆，伊犁草原"></a><br><strong>新疆</strong>　伊犁草原 | <a href="../public/covers/tibet.webp"><img src="../public/covers/tibet.webp" width="292" alt="西藏，布达拉宫"></a><br><strong>西藏</strong>　布达拉宫 |
+| <a href="../public/covers/yunnan.webp"><img src="../public/covers/yunnan.webp" width="292" alt="云南，丽江雪山"></a><br><strong>云南</strong>　丽江雪山 | <a href="../public/covers/guilin.webp"><img src="../public/covers/guilin.webp" width="292" alt="桂林，漓江"></a><br><strong>桂林</strong>　漓江 | <a href="../public/covers/sanya.webp"><img src="../public/covers/sanya.webp" width="292" alt="三亚，椰风海岸"></a><br><strong>三亚</strong>　椰风海岸 |
+| <a href="../public/covers/nanjing.webp"><img src="../public/covers/nanjing.webp" width="292" alt="南京，明城墙"></a><br><strong>南京</strong>　明城墙 | <a href="../public/covers/suzhou.webp"><img src="../public/covers/suzhou.webp" width="292" alt="苏州，园林月门"></a><br><strong>苏州</strong>　园林月门 | <a href="../public/covers/qingdao.webp"><img src="../public/covers/qingdao.webp" width="292" alt="青岛，栈桥"></a><br><strong>青岛</strong>　栈桥 |
+| <a href="../public/covers/xiamen.webp"><img src="../public/covers/xiamen.webp" width="292" alt="厦门，鼓浪屿"></a><br><strong>厦门</strong>　鼓浪屿 | <a href="../public/covers/harbin.webp"><img src="../public/covers/harbin.webp" width="292" alt="哈尔滨，圣索菲亚教堂"></a><br><strong>哈尔滨</strong>　圣索菲亚教堂 | <a href="../public/covers/changsha.webp"><img src="../public/covers/changsha.webp" width="292" alt="长沙，橘子洲"></a><br><strong>长沙</strong>　橘子洲 |
+| <a href="../public/covers/jiaxing.webp"><img src="../public/covers/jiaxing.webp" width="292" alt="嘉兴，南湖"></a><br><strong>嘉兴</strong>　南湖 | <a href="../public/covers/shangrao.webp"><img src="../public/covers/shangrao.webp" width="292" alt="上饶，望仙谷"></a><br><strong>上饶</strong>　望仙谷 | <a href="../public/covers/jingdezhen.webp"><img src="../public/covers/jingdezhen.webp" width="292" alt="景德镇，青花瓷"></a><br><strong>景德镇</strong>　青花瓷 |
+| <a href="../public/covers/nanchang.webp"><img src="../public/covers/nanchang.webp" width="292" alt="南昌，滕王阁"></a><br><strong>南昌</strong>　滕王阁 | <a href="../public/covers/jinan.webp"><img src="../public/covers/jinan.webp" width="292" alt="济南，趵突泉"></a><br><strong>济南</strong>　趵突泉 | <a href="../public/covers/xuzhou.webp"><img src="../public/covers/xuzhou.webp" width="292" alt="徐州，云龙湖"></a><br><strong>徐州</strong>　云龙湖 |
 
-Use case: illustration-story. Asset type: original universal default panorama for a premium travel diary app.
-A single enchanting full-bleed, wide landscape banner 2.3:1 of the feeling of setting out on a journey, not tied to any country. Early morning. Quiet sky in light pale mint blue on the upper left half, simple flat, empty space there. A luminous warm yellow morning sun over layered blue-green mountains is at 63% width. A vivid emerald and cream vintage camper van on the right foreground in three-quarter rear view driving away along a curving golden coastal road towards the hills. Little orange suitcase and rolled blanket on the roof of the van. Pine trees, yellow wildflowers, and poppies, aquamarine bay across the left lower half reflecting sunlight in white sparkles, distant tiny sailboat, clouds low at the horizon. A small iconic cream origami paper airplane with visible folded wing edges flying up towards the right at 74% width, 22% height, as if the logo of a travel diary had taken flight. Bird's-eye perspective over sea. Warm friendly nostalgic travel illustration, hand painted cel gouache with subtle textured lithographic grain. Elegant bold shapes with delightful fine detail, evergreen and teal with marigold, sepia brown and creamy sunlit whites. The camper is the focal point entirely within the right third, features visible at small sizes. No text, no symbols, no UI elements, no mockup, no signage, no city or famous landmarks, no logos, no people, NO frame or border.
+## 亚洲其他地区
 
-## 图版 01
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="../public/covers/tokyo.webp"><img src="../public/covers/tokyo.webp" width="292" alt="东京，东京塔"></a><br><strong>东京</strong>　东京塔 | <a href="../public/covers/osaka.webp"><img src="../public/covers/osaka.webp" width="292" alt="大阪，大阪城"></a><br><strong>大阪</strong>　大阪城 | <a href="../public/covers/hokkaido.webp"><img src="../public/covers/hokkaido.webp" width="292" alt="北海道，富良野花田"></a><br><strong>北海道</strong>　富良野花田 |
+| <a href="../public/covers/kyoto.webp"><img src="../public/covers/kyoto.webp" width="292" alt="京都，八坂塔"></a><br><strong>京都</strong>　八坂塔 | <a href="../public/covers/okinawa.webp"><img src="../public/covers/okinawa.webp" width="292" alt="冲绳，琉球海岸"></a><br><strong>冲绳</strong>　琉球海岸 | <a href="../public/covers/nara.webp"><img src="../public/covers/nara.webp" width="292" alt="奈良，奈良公园"></a><br><strong>奈良</strong>　奈良公园 |
+| <a href="../public/covers/seoul.webp"><img src="../public/covers/seoul.webp" width="292" alt="首尔，景福宫"></a><br><strong>首尔</strong>　景福宫 | <a href="../public/covers/bangkok.webp"><img src="../public/covers/bangkok.webp" width="292" alt="曼谷，郑王庙"></a><br><strong>曼谷</strong>　郑王庙 | <a href="../public/covers/singapore.webp"><img src="../public/covers/singapore.webp" width="292" alt="新加坡，滨海湾"></a><br><strong>新加坡</strong>　滨海湾 |
+| <a href="../public/covers/kualalumpur.webp"><img src="../public/covers/kualalumpur.webp" width="292" alt="吉隆坡，双子塔"></a><br><strong>吉隆坡</strong>　双子塔 | <a href="../public/covers/bali.webp"><img src="../public/covers/bali.webp" width="292" alt="巴厘岛，水神庙"></a><br><strong>巴厘岛</strong>　水神庙 | <a href="../public/covers/phuket.webp"><img src="../public/covers/phuket.webp" width="292" alt="普吉岛，安达曼海"></a><br><strong>普吉岛</strong>　安达曼海 |
+| <a href="../public/covers/vietnam.webp"><img src="../public/covers/vietnam.webp" width="292" alt="越南，下龙湾"></a><br><strong>越南</strong>　下龙湾 | <a href="../public/covers/india.webp"><img src="../public/covers/india.webp" width="292" alt="印度，泰姬陵"></a><br><strong>印度</strong>　泰姬陵 | <a href="../public/covers/maldives.webp"><img src="../public/covers/maldives.webp" width="292" alt="马尔代夫，水上屋"></a><br><strong>马尔代夫</strong>　水上屋 |
+| <a href="../public/covers/dubai.webp"><img src="../public/covers/dubai.webp" width="292" alt="迪拜，哈利法塔"></a><br><strong>迪拜</strong>　哈利法塔 | <a href="../public/covers/turkey.webp"><img src="../public/covers/turkey.webp" width="292" alt="土耳其，卡帕多奇亚"></a><br><strong>土耳其</strong>　卡帕多奇亚 | <a href="../public/covers/nepal.webp"><img src="../public/covers/nepal.webp" width="292" alt="尼泊尔，加德满都"></a><br><strong>尼泊尔</strong>　加德满都 |
+| <a href="../public/covers/thailand.webp"><img src="../public/covers/thailand.webp" width="292" alt="清迈，古寺天灯"></a><br><strong>清迈</strong>　古寺天灯 | <a href="../public/covers/srilanka.webp"><img src="../public/covers/srilanka.webp" width="292" alt="斯里兰卡，九孔桥"></a><br><strong>斯里兰卡</strong>　九孔桥 |  |
 
-`beijing.webp` · `shanghai.webp` · `guangzhou.webp` · `shenzhen.webp` · `hongkong.webp` · `macau.webp`
+## 欧洲
 
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Beijing, the Forbidden City palace red walls and richly tiled golden roofs on the right from above, a white carved stone balustrade, warm morning and a few spring magnolias.
-Top right: Shanghai seen from the Bund, Oriental Pearl tower and tall spiral Shanghai Tower on the right over the river with small white boat, apricot pink clouds at sunset and reflections.
-Middle left: Guangzhou, unmistakable slender twisted lattice hourglass Canton Tower on the right across the Pearl River, low white arched bridge below and red kapok blossoms, cyan spring day.
-Middle right: Shenzhen skyline with very tall pointed Ping An Finance Center and angular crystalline glass skyscrapers at right, palm trees along Shenzhen Bay park, sunlit blue-green sky.
-Bottom left: Hong Kong Victoria Harbour with bright scarlet junk sails on the right, neon lit dense hillside skyline, deep blue violet twilight and shimmering water.
-Bottom right: Macau historic Ruins of Saint Paul ornate stone church facade over a broad staircase at right, pastel Portuguese buildings and lanterns, honey sunlight.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="../public/covers/uk.webp"><img src="../public/covers/uk.webp" width="292" alt="英国，伦敦大本钟"></a><br><strong>英国</strong>　伦敦大本钟 | <a href="../public/covers/ireland.webp"><img src="../public/covers/ireland.webp" width="292" alt="爱尔兰，莫赫悬崖"></a><br><strong>爱尔兰</strong>　莫赫悬崖 | <a href="../public/covers/france.webp"><img src="../public/covers/france.webp" width="292" alt="法国，圣米歇尔山"></a><br><strong>法国</strong>　圣米歇尔山 |
+| <a href="../public/covers/netherlands.webp"><img src="../public/covers/netherlands.webp" width="292" alt="荷兰，郁金香花田"></a><br><strong>荷兰</strong>　郁金香花田 | <a href="../public/covers/belgium.webp"><img src="../public/covers/belgium.webp" width="292" alt="比利时，布鲁日"></a><br><strong>比利时</strong>　布鲁日 | <a href="../public/covers/germany.webp"><img src="../public/covers/germany.webp" width="292" alt="德国，新天鹅堡"></a><br><strong>德国</strong>　新天鹅堡 |
+| <a href="../public/covers/switzerland.webp"><img src="../public/covers/switzerland.webp" width="292" alt="瑞士，马特洪峰"></a><br><strong>瑞士</strong>　马特洪峰 | <a href="../public/covers/austria.webp"><img src="../public/covers/austria.webp" width="292" alt="奥地利，哈尔施塔特"></a><br><strong>奥地利</strong>　哈尔施塔特 | <a href="../public/covers/luxembourg.webp"><img src="../public/covers/luxembourg.webp" width="292" alt="卢森堡，峡谷古城"></a><br><strong>卢森堡</strong>　峡谷古城 |
+| <a href="../public/covers/monaco.webp"><img src="../public/covers/monaco.webp" width="292" alt="摩纳哥，蒙特卡洛"></a><br><strong>摩纳哥</strong>　蒙特卡洛 | <a href="../public/covers/liechtenstein.webp"><img src="../public/covers/liechtenstein.webp" width="292" alt="列支敦士登，瓦杜兹城堡"></a><br><strong>列支敦士登</strong>　瓦杜兹城堡 | <a href="../public/covers/italy.webp"><img src="../public/covers/italy.webp" width="292" alt="意大利，罗马斗兽场"></a><br><strong>意大利</strong>　罗马斗兽场 |
+| <a href="../public/covers/norway.webp"><img src="../public/covers/norway.webp" width="292" alt="挪威，罗弗敦峡湾"></a><br><strong>挪威</strong>　罗弗敦峡湾 | <a href="../public/covers/sweden.webp"><img src="../public/covers/sweden.webp" width="292" alt="瑞典，斯德哥尔摩"></a><br><strong>瑞典</strong>　斯德哥尔摩 | <a href="../public/covers/denmark.webp"><img src="../public/covers/denmark.webp" width="292" alt="丹麦，哥本哈根新港"></a><br><strong>丹麦</strong>　哥本哈根新港 |
+| <a href="../public/covers/finland.webp"><img src="../public/covers/finland.webp" width="292" alt="芬兰，拉普兰极光"></a><br><strong>芬兰</strong>　拉普兰极光 | <a href="../public/covers/iceland.webp"><img src="../public/covers/iceland.webp" width="292" alt="冰岛，教会山瀑布"></a><br><strong>冰岛</strong>　教会山瀑布 | <a href="../public/covers/estonia.webp"><img src="../public/covers/estonia.webp" width="292" alt="爱沙尼亚，塔林老城"></a><br><strong>爱沙尼亚</strong>　塔林老城 |
+| <a href="../public/covers/spain.webp"><img src="../public/covers/spain.webp" width="292" alt="西班牙，巴塞罗那"></a><br><strong>西班牙</strong>　巴塞罗那 | <a href="../public/covers/portugal.webp"><img src="../public/covers/portugal.webp" width="292" alt="葡萄牙，里斯本电车"></a><br><strong>葡萄牙</strong>　里斯本电车 | <a href="../public/covers/greece.webp"><img src="../public/covers/greece.webp" width="292" alt="希腊，圣托里尼"></a><br><strong>希腊</strong>　圣托里尼 |
+| <a href="../public/covers/czechia.webp"><img src="../public/covers/czechia.webp" width="292" alt="捷克，布拉格"></a><br><strong>捷克</strong>　布拉格 | <a href="../public/covers/hungary.webp"><img src="../public/covers/hungary.webp" width="292" alt="匈牙利，布达佩斯"></a><br><strong>匈牙利</strong>　布达佩斯 | <a href="../public/covers/croatia.webp"><img src="../public/covers/croatia.webp" width="292" alt="克罗地亚，杜布罗夫尼克"></a><br><strong>克罗地亚</strong>　杜布罗夫尼克 |
+| <a href="../public/covers/latvia.webp"><img src="../public/covers/latvia.webp" width="292" alt="拉脱维亚，里加老城"></a><br><strong>拉脱维亚</strong>　里加老城 | <a href="../public/covers/lithuania.webp"><img src="../public/covers/lithuania.webp" width="292" alt="立陶宛，特拉凯城堡"></a><br><strong>立陶宛</strong>　特拉凯城堡 | <a href="../public/covers/poland.webp"><img src="../public/covers/poland.webp" width="292" alt="波兰，克拉科夫"></a><br><strong>波兰</strong>　克拉科夫 |
+| <a href="../public/covers/slovenia.webp"><img src="../public/covers/slovenia.webp" width="292" alt="斯洛文尼亚，布莱德湖"></a><br><strong>斯洛文尼亚</strong>　布莱德湖 | <a href="../public/covers/russia.webp"><img src="../public/covers/russia.webp" width="292" alt="俄罗斯，莫斯科红场"></a><br><strong>俄罗斯</strong>　莫斯科红场 | <a href="../public/covers/vatican.webp"><img src="../public/covers/vatican.webp" width="292" alt="梵蒂冈，圣彼得广场"></a><br><strong>梵蒂冈</strong>　圣彼得广场 |
 
-## 图版 02
+## 美洲
 
-`taiwan.webp` · `dalian.webp` · `chengdu.webp` · `jiuzhaigou.webp` · `hangzhou.webp` · `chongqing.webp`
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="../public/covers/newyork.webp"><img src="../public/covers/newyork.webp" width="292" alt="纽约，自由女神像"></a><br><strong>纽约</strong>　自由女神像 | <a href="../public/covers/losangeles.webp"><img src="../public/covers/losangeles.webp" width="292" alt="洛杉矶，格里菲斯天文台"></a><br><strong>洛杉矶</strong>　格里菲斯天文台 | <a href="../public/covers/sanfrancisco.webp"><img src="../public/covers/sanfrancisco.webp" width="292" alt="旧金山，金门大桥"></a><br><strong>旧金山</strong>　金门大桥 |
+| <a href="../public/covers/chicago.webp"><img src="../public/covers/chicago.webp" width="292" alt="芝加哥，云门"></a><br><strong>芝加哥</strong>　云门 | <a href="../public/covers/lasvegas.webp"><img src="../public/covers/lasvegas.webp" width="292" alt="拉斯维加斯，大道夜景"></a><br><strong>拉斯维加斯</strong>　大道夜景 | <a href="../public/covers/hawaii.webp"><img src="../public/covers/hawaii.webp" width="292" alt="夏威夷，钻石头山"></a><br><strong>夏威夷</strong>　钻石头山 |
+| <a href="../public/covers/canada.webp"><img src="../public/covers/canada.webp" width="292" alt="加拿大，班夫国家公园"></a><br><strong>加拿大</strong>　班夫国家公园 | <a href="../public/covers/seattle.webp"><img src="../public/covers/seattle.webp" width="292" alt="西雅图，太空针塔"></a><br><strong>西雅图</strong>　太空针塔 | <a href="../public/covers/boston.webp"><img src="../public/covers/boston.webp" width="292" alt="波士顿，灯塔山"></a><br><strong>波士顿</strong>　灯塔山 |
+| <a href="../public/covers/washington.webp"><img src="../public/covers/washington.webp" width="292" alt="华盛顿，国会大厦"></a><br><strong>华盛顿</strong>　国会大厦 | <a href="../public/covers/miami.webp"><img src="../public/covers/miami.webp" width="292" alt="迈阿密，南海滩"></a><br><strong>迈阿密</strong>　南海滩 | <a href="../public/covers/vancouver.webp"><img src="../public/covers/vancouver.webp" width="292" alt="温哥华，斯坦利公园"></a><br><strong>温哥华</strong>　斯坦利公园 |
+| <a href="../public/covers/mexico.webp"><img src="../public/covers/mexico.webp" width="292" alt="墨西哥，奇琴伊察"></a><br><strong>墨西哥</strong>　奇琴伊察 | <a href="../public/covers/brazil.webp"><img src="../public/covers/brazil.webp" width="292" alt="巴西，里约热内卢"></a><br><strong>巴西</strong>　里约热内卢 | <a href="../public/covers/peru.webp"><img src="../public/covers/peru.webp" width="292" alt="秘鲁，马丘比丘"></a><br><strong>秘鲁</strong>　马丘比丘 |
+| <a href="../public/covers/argentina.webp"><img src="../public/covers/argentina.webp" width="292" alt="阿根廷，布宜诺斯艾利斯"></a><br><strong>阿根廷</strong>　布宜诺斯艾利斯 | <a href="../public/covers/chile.webp"><img src="../public/covers/chile.webp" width="292" alt="智利，百内国家公园"></a><br><strong>智利</strong>　百内国家公园 | <a href="../public/covers/cuba.webp"><img src="../public/covers/cuba.webp" width="292" alt="古巴，哈瓦那"></a><br><strong>古巴</strong>　哈瓦那 |
 
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Taipei Taiwan, unmistakable bamboo-shaped Taipei 101 at right among city rooftops seen from Xiangshan hill, coral peach sunset, green leaves, misty blue layers of mountains.
-Top right: Dalian northern China, the winding Xinghai Bay suspension bridge in the distance, bright blue sparkling sea, red and white lighthouse perched over rocky shore on the right, diving gulls.
-Middle left: Chengdu in Sichuan, adorable life-like giant panda lounging in a bamboo grove at the right foreground, old teahouse with round red lanterns and traditional tiled roof in the background, soft morning mist.
-Middle right: Jiuzhaigou China, snowy mountains over a calm turquoise lake reflecting forest of gold and red autumn leaves with travertine cascades and half-submerged white logs, vivid cerulean sky.
-Bottom left: West Lake China with a single delicate ancient Chinese hexagonal ink-roofed pavilion beside a low zigzag stone bridge over placid waters, distant Leifeng pagoda, pink lotus and willows, light jade sunrise.
-Bottom right: Chongqing Hongyadong, glowing golden tiered stilt houses on the cliff on the right stacked to dramatic heights, futuristic bridge over river, purple blue neon night.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
+## 大洋洲
 
-## 图版 03
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="../public/covers/australia.webp"><img src="../public/covers/australia.webp" width="292" alt="澳大利亚，悉尼歌剧院"></a><br><strong>澳大利亚</strong>　悉尼歌剧院 | <a href="../public/covers/melbourne.webp"><img src="../public/covers/melbourne.webp" width="292" alt="墨尔本，弗林德斯街车站"></a><br><strong>墨尔本</strong>　弗林德斯街车站 | <a href="../public/covers/newzealand.webp"><img src="../public/covers/newzealand.webp" width="292" alt="新西兰，南岛库克山"></a><br><strong>新西兰</strong>　南岛库克山 |
+| <a href="../public/covers/fiji.webp"><img src="../public/covers/fiji.webp" width="292" alt="斐济，南太平洋"></a><br><strong>斐济</strong>　南太平洋 |  |  |
 
-`xian.webp` · `xinjiang.webp` · `tibet.webp` · `yunnan.webp` · `guilin.webp` · `sanya.webp`
+## 非洲
 
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Xian, classic Chinese Bell Tower with multiple green tile roofs on a square stone base on right, illuminated by evening sun, ancient city streets in the distance, scarlet lanterns.
-Top right: Xinjiang road through the grasslands of Ili with brilliant yellow wildflowers, distant white yurts, two horses grazing in a stream, Tianshan snowy peaks and deep blue sky.
-Middle left: Lhasa Tibet, unmistakable Potala Palace high red and white walls rising from the hillside on the right, cloud shadows across ochre hills, Tibetan prayer flags at bottom.
-Middle right: Yunnan, Lijiang old town with its grey tiled roofs dancing up the hill and red lanterns below snowy Jade Dragon Snow Mountain, sunrise reflected in the snowy ridge, violet flowers.
-Bottom left: Guilin, fantastical mist and emerald karst peaks of Li River rising from pale green water, tiny bamboo raft with a fisherman and cormorant, soft painterly mist.
-Bottom right: Sanya tropical turquoise waters with golden curving beach, coconut palm trees framing on the right with the two iconic sail-shaped glass towers of Phoenix Island behind, warm sunshine.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="../public/covers/egypt.webp"><img src="../public/covers/egypt.webp" width="292" alt="埃及，吉萨金字塔"></a><br><strong>埃及</strong>　吉萨金字塔 | <a href="../public/covers/morocco.webp"><img src="../public/covers/morocco.webp" width="292" alt="摩洛哥，舍夫沙万"></a><br><strong>摩洛哥</strong>　舍夫沙万 | <a href="../public/covers/southafrica.webp"><img src="../public/covers/southafrica.webp" width="292" alt="南非，开普敦桌山"></a><br><strong>南非</strong>　开普敦桌山 |
+| <a href="../public/covers/kenya.webp"><img src="../public/covers/kenya.webp" width="292" alt="肯尼亚，草原日落"></a><br><strong>肯尼亚</strong>　草原日落 | <a href="../public/covers/tanzania.webp"><img src="../public/covers/tanzania.webp" width="292" alt="坦桑尼亚，乞力马扎罗"></a><br><strong>坦桑尼亚</strong>　乞力马扎罗 | <a href="../public/covers/mauritius.webp"><img src="../public/covers/mauritius.webp" width="292" alt="毛里求斯，海底瀑布"></a><br><strong>毛里求斯</strong>　海底瀑布 |
 
-## 图版 04
-
-`nanjing.webp` · `suzhou.webp` · `qingdao.webp` · `xiamen.webp` · `harbin.webp` · `changsha.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Nanjing, purple wisteria and Ming-era city wall on right, ochre and red layered gate tower, lake and far mountains, autumn golden foliage.
-Top right: Suzhou classical Chinese scholar garden in spring, a moon gate on the right in a curving white wall, blue tile roofs, sculptural limestone rock and a small pond, plum blossoms.
-Middle left: Qingdao red tiled European villas on a hillside above a turquoise bay, scarlet-roofed Huilan pavilion at the end of long stone pier over sea on right, white seagulls.
-Middle right: Xiamen Gulangyu island, traditional red brick coastal mansion in tropical greenery with a grand red domed roof and magenta bougainvillea on right, blue bay and vintage ferry below.
-Bottom left: Harbin Saint Sophia Cathedral onion dome green and brick walls, winter snow on the roofs, golden windows, soft lavender blue afternoon and frosted trees.
-Bottom right: Changsha, towering sandstone sculpture of a young Chinese revolutionary head with swept back hair looking into the distance on Orange Island park above the Xiang River, distant bridge, golden-red sunset with sparkling fireworks.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 05
-
-`jiaxing.webp` · `shangrao.webp` · `jingdezhen.webp` · `nanchang.webp` · `jinan.webp` · `xuzhou.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Jiaxing South Lake, still water lined with weeping willow, a single elegant red covered wooden boat on the right and traditional distant pavilion beyond, jade reflections in the early morning.
-Top right: Wangxian valley in Shangrao, traditional glowing timber houses built onto an impossibly steep lush cliff hidden in mist, waterfalls and winding river descending into the valley, dusk.
-Middle left: Jingdezhen, sunlit ceramic artist studio windowsill with an exquisite airy blue and white porcelain vase decorated with cobalt flowering branches and bowls on the right, old brick kilns and tiled village beyond.
-Middle right: Nanchang, imposing Tengwang Pavilion, red columns and many teal-green roofs, overlooking the Gan River and far modern skyline at rosy sunset.
-Bottom left: Jinan Baotu Spring pools with three distinct low bubbling fountains in jade green water, yellow and red pavilions and weeping willow reflections, lush summer leaves.
-Bottom right: Xuzhou Yunlong lake, golden autumn leaves on stone embankment close to a vivid teal lake, white long arched stone bridge to a golden ancient pagoda on distant verdant hill on the right, warm pink mist.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 06
-
-`tokyo.webp` · `osaka.webp` · `hokkaido.webp` · `kyoto.webp` · `okinawa.webp` · `nara.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Tokyo Tower (classic red and white steel lattice tapering to a thin red spire) is prominent at right above densely packed modern rooftops and yellow taxi lights, pink citrus sunset with Mount Fuji distant left.
-Top right: Osaka Castle monumental white and green Japanese keep with golden accents at right, pink blossom trees and blue moat reflecting sky, clean blue afternoon.
-Middle left: Sweeping purple lavender field and bands of colorful summer flowers leading to an elegant white windmill with red roof on the right, rolling green hills, distant blue peaks and cotton white clouds at Furano Hokkaido.
-Middle right: Twilight in Kyoto Japan, five tier dark wooden Yasaka pagoda above old machiya roof tiles in traditional sloping street with lanterns, glowing golden evening sky.
-Bottom left: Okinawa tropical lagoon with a wide vermilion Shuri-style traditional temple gate with red tiled roof on right, white sand, palm trees and red hibiscus, incredible blue water.
-Bottom right: Nara Park in autumn, a lovely spotted sika deer standing on a golden leaf-strewn meadow on the right with distant Todai-ji temple and bright red Japanese maple branches.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 07
-
-`seoul.webp` · `bangkok.webp` · `singapore.webp` · `kualalumpur.webp` · `bali.webp` · `phuket.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Seoul. Traditional Korean royal palace with intricate turquoise and dark roof in snow, orange glow in windows, distant N Seoul Tower on a hill under pastel rose sky.
-Top right: Bangkok Wat Arun tall porcelain Buddhist stupa at right, golden sun just setting behind ornate spires, long ornate Thai boat trailing through orange Chao Phraya river reflections.
-Middle left: Singapore Marina Bay Sands triple tower hotel with ship on top and vivid pink purple enormous Supertree structures and lotus-shaped museum by the lagoon at twilight.
-Middle right: Kuala Lumpur silver twin Petronas towers with skybridge on the right over a richly planted tropical green park with vivid pink hibiscus and deep blue skies.
-Bottom left: Bali Ulun Danu Bratan temple on lakeside, many dark thatched tiered roofs at right, blue mountains above green lake, warm mist, pink lotuses and frangipani flowers.
-Bottom right: Thai tropical paradise near Phuket, iconic limestone stacks in a bright aquamarine lagoon and one iconic Thai wooden long-tail boat with bright ribbons on white sandy beach at right, blue skies.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 08
-
-`vietnam.webp` · `india.webp` · `maldives.webp` · `dubai.webp` · `turkey.webp` · `nepal.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Vietnam famous Ha Long Bay sea of emerald karst islands and a large traditional cruise ship with burnished ochre sails on the right, jade sunrise and drifting clouds.
-Top right: India majestic white Taj Mahal with delicate minarets and reflection pool at dawn, coral sunset light and flowering trees.
-Middle left: Maldives, thatched overwater wooden villas on the right connected by a long curving raised jetty, turquoise ocean, a distant seaplane, coconut palm leaves.
-Middle right: Dubai dramatic ultramodern golden skyline with the Burj Khalifa needle skyscraper on right and rippling amber desert dunes in the foreground, camel caravan in distance.
-Bottom left: Cappadocia Turkey. A multitude of colorful striped hot air balloons rising from natural stone fairy chimneys at robin egg blue and rose dawn, one large red balloon on the right.
-Bottom right: Kathmandu Nepal, Boudhanath white stupa and golden tower flying bright rainbow prayer flags against a dramatic backdrop of shining Himalayan peaks in cold morning light.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 09
-
-`uk.webp` · `ireland.webp` · `france.webp` · `netherlands.webp` · `belgium.webp` · `germany.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: London United Kingdom: Westminster Elizabeth Tower and Big Ben above the Thames, red double decker bus crossing the bridge at right underneath billowing rain clouds with warm sunbeams.
-Top right: Ireland: emerald green Atlantic Cliffs of Moher in waves of green plunging to blue sea and frothy waves, a small circular stone O Briens tower at right and pale clouds.
-Middle left: France: iconic silhouette of Mont Saint Michel abbey rising at right from Normandy tidal flats in misty yellow sunrise, a winding stream reflecting rose sky, lavender wildflowers.
-Middle right: Netherlands Holland: brilliant rows of red and golden tulips leading to two traditional Dutch windmills at right against soft blue sky, curving canal.
-Bottom left: Belgium: Bruges, Flemish stepped gables in warm ochre brick alongside a small stone bridge with swans and the belfry tower beyond, romantic canal reflections, dusk.
-Bottom right: Germany Bavaria: striking fairytale white stone Neuschwanstein castle with many tall narrow pointed blue roofs on its forested hill right, glowing yellow forests and snow dusted mountains behind.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 10
-
-`switzerland.webp` · `austria.webp` · `luxembourg.webp` · `monaco.webp` · `liechtenstein.webp` · `italy.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Swiss Alps, sharp distinctive Matterhorn, crimson red panoramic Swiss train crossing a pale stone arched viaduct, snowy slopes and lush green alpine meadows with tiny alpine daisies.
-Top right: Austria: Hallstatt lake scene, classic view of single slender dark church steeple in lakeside Austrian village on the right, steep blue mountainside with wooden alpine chalets, sparking water and mist.
-Middle left: Luxembourg old town Grund: formidable arched stone fortifications over deep green forested ravine with the pointed church spire and orange tiled roofs below at sunset.
-Middle right: Monte Carlo Monaco: sunlit Mediterranean port with small elegant white yachts below a cliff of cream and salmon colored Belle Epoque villas, tropical bougainvillea and azure water.
-Bottom left: Liechtenstein: distinctive squat Vaduz Castle with whitewalls and a stone round tower among alpine pines on a grassy hillside above the Rhine valley, distant blue peaks in early autumn.
-Bottom right: Italy Rome: sunlit warm sandstone arches of Coliseum at the right with cypress and umbrella pines at sunset, little red Vespa scooter, warm apricot sky.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 11
-
-`norway.webp` · `sweden.webp` · `denmark.webp` · `finland.webp` · `iceland.webp` · `estonia.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Norway Reine Lofoten: vivid scarlet rorbu fishing cottages on stilts above turquoise fjord below sharp snowy mountains, strong aqua and violet northern lights streaming through dark indigo sky.
-Top right: Stockholm Sweden: warm glow of Gamla Stan with red and ochre Swedish townhouses, green church spires and a white traditional steam ferry passing, early autumn, clear sky.
-Middle left: Denmark Copenhagen: iconic rows of colourful tall skinny gabled canal houses on Nyhavn harbor and wooden sailboats, bicycle at right foreground, clear sunny skies.
-Middle right: Finland Lapland: forest of snow laden pines at blue hour, cozy small glass geodesic igloo cabins with glowing amber interiors, reindeer at edge, pale green aurora.
-Bottom left: Iceland: mighty sloping cone of Kirkjufell mountain to right overlooking several broad white waterfalls between bright green slopes cascading down black basalt, pink midnight sun and waterfall mist.
-Bottom right: Estonia: Tallinn medieval skyline, iconic round grey battlement towers with pointed orange roofs and slender green church spires, pure snowy white tiles and rose morning snow.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 12
-
-`spain.webp` · `portugal.webp` · `greece.webp` · `czechia.webp` · `hungary.webp` · `croatia.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Spain Barcelona: many intricate pointy sandy spires of Sagrada Familia above green trees viewed from curving colorful mosaic tiled benches of Park Guell, deep clear Mediterranean sunshine.
-Top right: Portugal Lisbon: a charming yellow antique tram descending a steep cobbled road through colorful facades with blue azulejo tiles, red rooftops dropping toward a bright blue river, bougainvillea.
-Middle left: Greece Santorini: bright azure domes and whitewashed cubic terraced houses of Oia above blue Aegean caldera, pink bougainvillea and distant sailboats.
-Middle right: Prague Czech Republic: over the stone arch Charles Bridge, Gothic dark towers and red-tiled rooftops, soft pink sunrise and swans in river, city castle in distance.
-Bottom left: Hungary Budapest: magnificent neo Gothic domed Parliament building on the Danube river, orange window lights reflecting at violet sunset, stone arch and chain bridge near right edge.
-Bottom right: Croatia Dubrovnik: warm terracotta tiled roofs of walled medieval city jutting into deep Adriatic sea; tiny sailboats off shore, cypress foreground.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 13
-
-`newyork.webp` · `losangeles.webp` · `sanfrancisco.webp` · `chicago.webp` · `lasvegas.webp` · `hawaii.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: New York USA: Statue of Liberty with bright green patina at right, dramatic Manhattan skyline and Empire State Building beyond Hudson River, peach afterglow and tiny ferries.
-Top right: Los Angeles: tall fan palms framing the iconic ivory domed Griffith Observatory on right overlooking Los Angeles city and distant skyscrapers at golden sunset under pink sky, a classic pastel car.
-Middle left: San Francisco: famous Golden Gate Bridge right tower glowing vermilion above sparkling blue bay with ribbons of fog, wild orange California poppies on the headlands.
-Middle right: Chicago: iconic silver mirrored Cloud Gate sculpture at Millennium Park on the right reflecting blue city towers and golden trees, blue lake in background.
-Bottom left: Las Vegas Strip: gold lit fountains dancing above reflecting pool, neon pink and blue futuristic hotels featuring an illuminated pyramid and giant glowing orange sphere, violet evening sky, zero lettering.
-Bottom right: Hawaii Honolulu: distinctive Diamond Head crater behind white Waikiki beach, turquoise breaking waves, coconut palms at the right over pink and yellow surfboards in warm sand, clear sunny day.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 14
-
-`canada.webp` · `seattle.webp` · `boston.webp` · `washington.webp` · `miami.webp` · `vancouver.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Canada: three bright red wooden canoes floating on the turquoise waters of Moraine Lake under the snow-capped peaks of the Canadian Rockies at Banff, red maple leaves at edge, pine forests.
-Top right: Seattle USA: Space Needle prominent right against Mount Rainier over green hills with evergreen trees and Puget Sound, pastel lavender evening.
-Middle left: Boston USA: Acorn Street Boston Beacon Hill historic red brick row houses, iron gas street lamps and cobbles covered in orange maple leaves, golden autumn morning.
-Middle right: Washington DC USA: luminous white neoclassical Capitol building with central rotunda and steps by the reflecting pool, a few pink cherry tree branches and deep blue sky.
-Bottom left: Miami South Beach USA: bright art deco lifeguard tower in pink, teal and yellow on white sand, tropical palm trees and turquoise Atlantic Ocean, happy pastel sky.
-Bottom right: Vancouver Canada: Stanley Park seawall with a little red and white lighthouse on right, tall glass downtown city towers across bay against snowy mountains, sea plane, autumn light.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 15
-
-`mexico.webp` · `brazil.webp` · `peru.webp` · `argentina.webp` · `chile.webp` · `cuba.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Mexico Yucatan Chichen Itza famous stone step pyramid towering over tropical jungle at right, orange marigolds and agaves in foreground, bright blue afternoon.
-Top right: Brazil Rio: white Christ the Redeemer sculpture with outstretched arms on right overlooking turquoise Guanabara Bay, sugarloaf mountain, beaches and green hills at sunset.
-Middle left: Peru Andes: stone terraces of Machu Picchu circling distinctive pointed steep green mountain, a small white llama right foreground in thin wisps of clouds and high altitude light.
-Middle right: Argentina Buenos Aires: bright orange blue and yellow painted corrugated metal houses in Caminito La Boca, window shutters and balconies decorated with flowers and an antique bicycle, no signs.
-Bottom left: Chile Patagonia: three massive serrated granite fingers of Torres del Paine glow rose in dawn light above a blue glacial lake, golden grass, condor distant.
-Bottom right: Havana Cuba: bright old pink convertible in the right foreground on coastal Malecon avenue, facades of pastel colonial buildings with palm trees, foamy Atlantic Ocean and coral sunset sky.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 16
-
-`australia.webp` · `melbourne.webp` · `newzealand.webp` · `fiji.webp` · `thailand.webp` · `srilanka.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Sydney Australia: unmistakable ivory sails of the opera house on the right, distant arched Harbour Bridge, sparkling blue harbor and little green ferry, golden morning.
-Top right: Melbourne Australia: historical green and yellow tram passing ornate ochre Flinders Street Station and dome, autumn leaves and wet reflections on street at dusk.
-Middle left: New Zealand South Island landscape: distinctive snowy Mount Cook with a turquoise glacier lake, road with a small cream camper van driving alongside masses of wild violet and pink lupin flowers in foreground, luminous sunny morning.
-Middle right: Fiji tropical small island with traditional thatched-roof huts nestled amongst very tall leaning coconut trees, luminous azure coral reef, exotic flowers and small wooden outrigger boat by shore.
-Bottom left: Northern Thailand Chiang Mai: golden Buddhist temple with tiered vermilion roof and tall golden spires, floating paper sky lanterns at twilight, mountains in distance.
-Bottom right: Sri Lanka Ella: bright blue mountain train crossing Nine Arches stone bridge curving over emerald tea hills and jungle palms, golden light and light fog.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 17
-
-`egypt.webp` · `morocco.webp` · `southafrica.webp` · `kenya.webp` · `tanzania.webp` · `mauritius.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Egypt great pyramids and Great Sphinx of Giza on the right at sunset, two tiny riders on camels cresting golden dunes, dusty rosy sky with long shadows.
-Top right: Morocco Chefchaouen city of deep cobalt blue narrow streets and steps, arched intricately carved door at right, terracotta pots with red blooms, pink bougainvillea, strong sunshine.
-Middle left: Cape Town South Africa iconic flat-topped Table Mountain above a jewel blue bay viewed from Bloubergstrand, pink wildflowers and granite rocks near a small African penguin on right.
-Middle right: Kenyan savanna: a graceful giraffe and calf beside a flat-topped acacia tree, setting vermilion sun as backdrop and layers of purple mountains beyond golden grasses.
-Bottom left: Tanzania elephants strolling in golden tall grass below snowy Mount Kilimanjaro and silhouetted distant acacias, golden morning light, painterly clouds.
-Bottom right: Mauritius island: steep basalt massif Le Morne rising from a jewel-toned ocean lagoon seen from the air, curling ribbons of underwater sand waterfall, tiny catamaran, gorgeous blue daylight.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
-
-## 图版 18
-
-`latvia.webp` · `lithuania.webp` · `poland.webp` · `slovenia.webp` · `russia.webp` · `vatican.webp`
-
-Use case: illustration-story, editorial travel art.
-A single exquisite travel-print atlas plate. Landscape canvas 1728x1152. Strict layout: SIX different equally sized full-bleed landscape panoramas in an exact grid, TWO columns and THREE rows. Each cell is a wide 2.25:1 landscape poster; all six edges touch, no gutters, no outside margins. Straight cuts at 50% width, 33.33% and 66.67% height. Each picture is a complete different scene and time of day, NO crossover objects.
-Art direction: gorgeous, graphic contemporary East Asian railway travel prints. Hand painted cel gouache with subtle lithographic paper grain. Clean jewel-like shapes, charming fine architectural and botanical details, intense aquamarine, rich blue shadows, warm cream, bright tangerine and vermilion. Natural luminous skies. Highly specific, recognizable local landmarks, postcard quality at small sizes. In EACH cell position the main recognizable landmark right of center, between 53% and 78% width, not cut off by the top. Keep upper left simple and open for an app title to be added later. Go right to the edges. No people close up. No words, letters, numerals, captions, signage, logos, watermarks, decorative frames or borders. NO text in any language.
-Top left: Latvia Riga old town, beautiful House of the Blackheads with red patterned bricks, ornate stepped gables and white stone ornament, historical city square, pastel apricot sky.
-Top right: Lithuania Trakai moated island castle warm red brick towers with pointy red roofs on lake at sunrise, wooden bridge leading across lake, small boats.
-Middle left: Poland Krakow old town square, pointed twin brick basilica towers and warm Renaissance arcades, a white horse drawn carriage in the foreground.
-Middle right: Slovenia Lake Bled, picturesque small church island with tall slender spire on emerald alpine lake below Julian Alps; traditional pletna wooden boat.
-Bottom left: Moscow Russia Saint Basils cathedral distinctive colorful onion domes at right in Red Square on a snowy pastel winter afternoon, glowing street lamps and snow covered evergreen branches.
-Bottom right: Vatican City Saint Peters Square and pale marble colonnades, magnificent tall Renaissance dome of basilica at right, sunlit morning, fountain spraying in foreground.
-Exactly SIX independent landscape panels in two columns, three equal rows. No typography.
+[返回图鉴顶部](#目的地图鉴)　·　[经典系列](artwork.md)

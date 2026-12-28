@@ -1,28 +1,28 @@
-# 沿途的七张旅行封面
+# 经典系列与创作说明
 
-由内置 ImageGen 工具生成，原始构图提示词如下。项目使用的图片已经压缩并保存在 public/covers 下，不会在 App 运行时请求图片服务。图标为单独绘制的矢量图形。
+[返回沿途](../README.md)　·　[目的地图鉴](atlas.md)
 
-## rail.webp
+## 在路上
 
-Use case: illustration-story
-Create a single stunning landscape edge-to-edge Japanese railway travel poster illustration, wide aspect ratio 2.55:1. NO TEXT whatsoever. An iconic green and buttercream vintage two-car Enoden train seen from the front and side at a seaside level crossing on the RIGHT third of the frame on a sunny bright afternoon. Rails sweep across the lower right, power poles above train, intense blue turquoise sparkling sea across the lower left, distant tiny Enoshima island and low headland, frothy white surf, fencing, a few little rich green bushes and pink hydrangea flowers along bottom edge. A yellow and black striped railway crossing signal on the right, delicate overhead catenary wires in the right sky. Several tiny white seagulls. Gorgeous towering white cumulus clouds on the far right. A wide sky of soft pale clear cyan blue, kept LIGHT, extremely open and simple on the LEFT HALF for typography I will overlay later. Horizon at 55 percent down the image. The train is the hero, entirely within right half and between 25 and 86 percent height; lively perspective receding towards center. Art-directed Japanese summer nostalgia travel print, hand-painted crisp cel gouache and screen print, subtly grainy printed pigments, bright turquoise water with glints, deep pine and emerald greens, warm creamy whites, little sunlit yellow accents. Intentional graphic forms, beautifully detailed, uplifting, charming, professional limited edition artwork. Full bleed artwork only, NO matting, NO border, NO type, NO words, numbers, signage, logos, no humans, no watermark. NOT a mockup.
+[![沿海公路上的绿色旅行车与纸飞机](../public/covers/depart.webp)](../public/covers/depart.webp)
 
-## bay.webp · valley.webp · canal.webp
+新旅程的默认封面。一辆车、一条沿海公路和图标里的纸飞机，让旅程在选定目的地之前就有自己的封面。
 
-Use case: illustration-story
-A single vertical travel poster contact sheet made from EXACTLY THREE equally tall horizontal panorama illustrations stacked vertically. Each strip is a separate full-width 2.5:1 picture occupying exactly one third of the canvas, sharp horizontal cuts at 1/3 and 2/3. NO gaps, NO frames, no graphics, NO text, NO humans. Canvas overall portrait 4:5. 
-Unified style: Stunning art-directed nostalgic Japanese and Chinese travel posters, hand-painted with crisp cel gouache and screen print, subtly grainy printed pigments, brilliant colors, rich sunlit warm details. Intentional graphic forms, beautifully detailed, uplifting, charming, professional limited edition landscape prints. Each composition follows a rule: keep TOP LEFT of each scene open, soft pastel sky for overlaying title later; main subject on RIGHT, lower half across entire width beautifully detailed.
-TOP strip: Coastal northern China sunset in Dalian. Gorgeous peach pink sky with soft lilac clouds, blue bay, silhouette of distant city and hills, dramatic sweeping suspension bridge over the sea receding to center, white lighthouse with vivid red top on rocky point foreground on RIGHT, little gulls, a tiny sailboat, pink flowers. 
-MIDDLE strip: Jiuzhaigou national park in autumn in China. Glorious golden and vermilion trees across lower-right and center framing sparkling turquoise glassy lake, angular snow-capped mountains on right, sunlight, pale mint skies, small wooden walkway along water, reflections. 
-BOTTOM strip: Traditional picturesque Chinese water town, Jiangnan. Warm creamy misty peach sky with distant mountains, small ancient white houses with ink-dark upturned tile roofs and red lanterns and willow trees on RIGHT side of a canal, arched stone bridge, small wooden boat to the left casting soft reflection in teal water and green leaves.
-No words, no characters, no lines between pictures. Three equal landscape panels only.
+## 七张经典封面
 
-## fuji.webp · paris.webp · lake.webp
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="../public/covers/rail.webp"><img src="../public/covers/rail.webp" width="292" alt="湘南电车，镰仓海岸"></a><br><strong>湘南电车</strong>　镰仓海岸 | <a href="../public/covers/bay.webp"><img src="../public/covers/bay.webp" width="292" alt="海湾落日，大连"></a><br><strong>海湾落日</strong>　大连 | <a href="../public/covers/valley.webp"><img src="../public/covers/valley.webp" width="292" alt="雪山秋色，九寨沟"></a><br><strong>雪山秋色</strong>　九寨沟 |
+| <a href="../public/covers/canal.webp"><img src="../public/covers/canal.webp" width="292" alt="江南水巷，江南水乡"></a><br><strong>江南水巷</strong>　江南水乡 | <a href="../public/covers/fuji.webp"><img src="../public/covers/fuji.webp" width="292" alt="樱花富士，富士山"></a><br><strong>樱花富士</strong>　富士山 | <a href="../public/covers/paris.webp"><img src="../public/covers/paris.webp" width="292" alt="塞纳河畔，巴黎"></a><br><strong>塞纳河畔</strong>　巴黎 |
+| <a href="../public/covers/lake.webp"><img src="../public/covers/lake.webp" width="292" alt="湖畔春色，湖心亭"></a><br><strong>湖畔春色</strong>　湖心亭 |  |  |
 
-Use case: illustration-story
-A single vertical travel poster contact sheet made from EXACTLY THREE equally tall horizontal panorama illustrations stacked vertically. Each strip is a separate full-width 2.5:1 picture occupying exactly one third of the canvas, sharp horizontal cuts at 1/3 and 2/3. NO gaps, NO frames, no graphics, NO text, NO humans. Canvas overall portrait 4:5. 
-Unified style: Stunning art-directed nostalgic Japanese and Chinese travel posters, hand-painted with crisp cel gouache and screen print, subtly grainy printed pigments, brilliant colors, rich sunlit warm details. Intentional graphic forms, beautifully detailed, uplifting, charming, professional limited edition landscape prints. Each composition follows a rule: keep TOP LEFT of each scene open, soft pastel sky for overlaying title later; main subject on RIGHT, lower half across entire width beautifully detailed.
-TOP strip: Japan, iconic Fuji mountain with snow on its blue crown on the RIGHT and a vivid red pagoda among delicate pink spring cherry trees at far right. Soft pale powder blue sky, a low little town and a clear blue lake, scattered cherry petals floating by.
-MIDDLE strip: A Paris street seen from above across the Seine. Eiffel tower in warm dark brown on the RIGHT, creamy limestone Parisian apartment rooftops with tiny mansards in muted blues, street cafes along the lower edge and tiny red car, trailing autumn trees and warm buttery pastel yellow sunlight and cotton clouds above. 
-BOTTOM strip: North China, a peaceful traditional red Chinese temple pavilion with ornate deep green tiled roof, on RIGHT edge of a peaceful lake, weeping green willows and pink lotus flowers right foreground, a small boat and arched stone bridge, distant mountains in the mist, fresh icy pale mint sky, soft morning light.
-No words, no characters, no lines between pictures. Three equal landscape panels only.
+这组插画以场景命名。譬如，搜索「大连」既能找到目的地系列的星海湾，也能找到经典系列的海湾落日。
+
+## 插画制作与使用
+
+封面使用 ImageGen 生成，再经裁切、检查和 WebP 压缩。画面采用横向旅行海报构图，右侧保留地标，左侧为旅程名称和日期预留空间。地标、色彩与季节属于艺术化表现，不作为实景或路线依据。
+
+- [纸飞机图标](../public/mark.svg) 用 SVG 单独绘制，安装图标为不同尺寸的 PNG。
+- [封面文件](../public/covers/)随程序离线安装。选择、收藏和检索均在设备上完成，运行时无需生成图片。
+- [图鉴索引](../src/cover-catalog.ts) 为每张图保留固定编号、地区、名称、场景及别名。备份引用固定编号，新增封面时应保留旧编号与文件。
+- [图库测试](../tests/covers.test.ts) 检查插画文件、编号、搜索和备份兼容性。
