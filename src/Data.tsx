@@ -12,6 +12,7 @@ import {
   Image,
   ChevronRight,
   CloudOff,
+  Cloud,
   HardDrive,
   ArrowUpRight,
   PlusSquare,
@@ -67,7 +68,7 @@ export function MenuItem({
 const backupFile = (list: Trip[], name = '沿途') =>
   getFile(name + '-' + today() + '.json', backup(list), 'application/json')
 export function SettingsSheet() {
-  const { show, notify, book, ready, phase, commit } = useWay()
+  const { show, notify, book, ready, phase, commit, cloud } = useWay()
   const input = useRef<HTMLInputElement>(null)
   const [busy, setBusy] = useState(false)
   const file = async (f: File) => {
@@ -97,6 +98,12 @@ export function SettingsSheet() {
           {ready && <Check size={18} />}
         </div>
         <div className="menu">
+          <MenuItem
+            icon={Cloud}
+            title="私人云同步"
+            sub={cloud.label}
+            action={() => show({ type: 'cloud' })}
+          />
           <MenuItem
             icon={ScanLine}
             title="扫码接收"
@@ -152,7 +159,10 @@ export function SettingsSheet() {
         <div className="notice">
           <ShieldCheck size={18} />
           <span>
-            记录只在当前设备的这个应用里。不会自动同步。请先添加到主屏幕，再从桌面打开并导入。换手机、删应用或清理网站数据前，请先备份。备份含明文账目，请妥善保存。
+            {cloud.link
+              ? '已连接私人云端。修改和删除会同步到其他已连接的设备。'
+              : '默认只保存在本机。请先添加到主屏幕，再从桌面打开并导入或连接云端。'}
+            换手机、删应用或清理网站数据前请导出备份。备份含明文账目，请妥善保存。
           </span>
         </div>
         <ThemeSelect />

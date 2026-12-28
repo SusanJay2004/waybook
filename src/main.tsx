@@ -40,10 +40,13 @@ import { Ledger, MiniTrip, Watch, TripList, Ticket, SearchSheet, DesktopExtra, R
 import { SettingsSheet, InstallSheet, ImportSheet, HistorySheet, ExportSheet } from './Data'
 import { Scan, Transfer } from './Scan'
 import { QuickSheet } from './QuickSheet'
+import { useCloud } from './useCloud'
+import { CloudSheet } from './CloudSheet'
 import './style.css'
 import './forms.css'
 import './night.css'
 import './covers.css'
+import './cloud.css'
 
 const pages = [
   { key: 'ledger', title: '账本', icon: BookOpen },
@@ -94,6 +97,8 @@ function PanelView({ p }: { p: Panel }) {
       return <SearchSheet />
     case 'filter':
       return <SearchSheet filter={p.filter} title={p.title} />
+    case 'cloud':
+      return <CloudSheet />
     case 'settings':
       return <SettingsSheet />
     case 'import':
@@ -167,7 +172,20 @@ function App({ first }: { first: RecordState }) {
   }, [])
   const timer = useRef<number>(0)
   const busy = useRef(false)
-  const { ready, phase } = useOffline(!!panel || !!toast, busy, { trip: t.id, page, day })
+  const cloud = useCloud(ref, busy, (!!panel && panel.type !== 'cloud') || !!toast, (state) => {
+    const next = state.book.trips.find((x) => x.id === state.book.active)
+    sync(state)
+    if (
+      next &&
+      (t.id !== next.id || (!['all', 'pre', 'trip'].includes(day) && !days(next).includes(day)))
+    )
+      dayChange(defaultDay(next))
+  })
+  const { ready, phase } = useOffline(!!panel || !!toast || cloud.running, busy, {
+    trip: t.id,
+    page,
+    day,
+  })
   const notify: Notify = useCallback((text, undo) => {
     clearTimeout(timer.current)
     setToast({ text, undo, key: Date.now() })
@@ -315,6 +333,7 @@ function App({ first }: { first: RecordState }) {
     addPlan,
     ready,
     phase,
+    cloud,
   }
   const tabs = pages.map(({ title, key, icon: Icon }) => (
     <button
@@ -359,7 +378,10 @@ function App({ first }: { first: RecordState }) {
             </button>
             <button
               type="button"
-              className="circle config"
+              className={
+                'circle config' +
+                (cloud.link && (cloud.problem || cloud.review) ? ' needs-attention' : '')
+              }
               aria-label="设置与数据"
               onClick={() => show({ type: 'settings' })}
             >
@@ -403,6 +425,11 @@ function App({ first }: { first: RecordState }) {
                 <Check size={14} />
                 已保存在本机{ready ? ' · 离线可用' : ''}
               </div>
+              {cloud.link && (
+                <button className="cloud-caption" onClick={() => show({ type: 'cloud' })}>
+                  {cloud.label}
+                </button>
+              )}
             </div>
           </div>
         )}

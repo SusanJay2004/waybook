@@ -81,7 +81,7 @@ export function Transfer() {
     </Sheet>
   )
 }
-export function Scan() {
+export function Scan({ pair, back }: { pair?: (value: string) => void; back?: () => void }) {
   const { show } = useWay()
   const [msg, setMsg] = useState('')
   const [progress, setProgress] = useState({ received: 0, total: 0 })
@@ -150,7 +150,14 @@ export function Scan() {
               const code = decoder(ctx.getImageData(0, 0, size, size).data, size, size, {
                 inversionAttempts: 'dontInvert',
               })
-              if (code) {
+              if (code && pair) {
+                if (/^wb1\.[A-Za-z0-9_-]{43}$/.test(code.data)) {
+                  stop()
+                  pair(code.data)
+                  return
+                }
+                setMsg('请扫「私人云同步」中出示的同步码。')
+              } else if (code) {
                 const state = await receiver.current.add(code.data)
                 if (done) return
                 if (state) {
@@ -176,7 +183,11 @@ export function Scan() {
         if (!done) {
           stop()
           setRunning(false)
-          setMsg('无法开启相机。请允许相机权限，或用「导入备份」选择 JSON 文件。')
+          setMsg(
+            pair
+              ? '无法开启相机。请允许相机权限，或改用粘贴同步码。'
+              : '无法开启相机。请允许相机权限，或用「导入备份」选择 JSON 文件。',
+          )
         }
       }
     }
@@ -185,12 +196,13 @@ export function Scan() {
       stop()
       document.removeEventListener('visibilitychange', pause)
     }
-  }, [running, show])
+  }, [running, show, pair])
   return (
-    <Sheet title="扫码接收">
+    <Sheet title={pair ? '扫描同步码' : '扫码接收'} close={back}>
       <div className="form-pad scan">
         <p className="explain">
-          将另一台设备上的传账码放进取景框，完整露出白边。只用本机相机读取，不上传画面。
+          将另一台设备上的{pair ? '同步码' : '传账码'}
+          放进取景框，完整露出白边。只用本机相机读取，不上传画面。
         </p>
         <div className="scanner">
           {running ? <video ref={video} muted autoPlay playsInline /> : <ScanLine size={65} />}
@@ -226,9 +238,15 @@ export function Scan() {
             暂停扫描
           </button>
         )}
-        <button className="text-btn" onClick={() => show({ type: 'settings' })}>
-          改用 JSON 文件导入
-        </button>
+        {pair ? (
+          <button className="text-btn" onClick={back}>
+            改用粘贴同步码
+          </button>
+        ) : (
+          <button className="text-btn" onClick={() => show({ type: 'settings' })}>
+            改用 JSON 文件导入
+          </button>
+        )}
       </div>
     </Sheet>
   )

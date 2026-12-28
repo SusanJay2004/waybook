@@ -55,6 +55,7 @@ import {
 import { palette } from './export'
 import type { RecordState } from './store'
 import type { UpdateStatus } from './useOffline'
+import type { useCloud } from './useCloud'
 
 export type Page = 'ledger' | 'agenda' | 'report' | 'trips'
 export type Panel =
@@ -64,6 +65,7 @@ export type Panel =
   | {
       type:
         | 'settings'
+        | 'cloud'
         | 'export'
         | 'pack'
         | 'search'
@@ -100,6 +102,7 @@ export type Actions = {
   addPlan: (date?: string) => void
   ready: boolean
   phase: UpdateStatus
+  cloud: ReturnType<typeof useCloud>
 }
 export const Context = createContext<Actions | null>(null)
 export const useWay = () => useContext(Context)!

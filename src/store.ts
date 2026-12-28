@@ -1,10 +1,53 @@
 import { openDB, type DBSchema } from 'idb'
 import { backupSchema, type Book, type Trip } from './model'
 import { sample } from './demo'
+import type { Snapshot } from './vault'
+
+// Stored under a distinct key, outside undo history and exported books.
+// Keeping both keys in the original store lets a pull update the book and
+// its merge base in one IDB transaction, with no version change on upgrade.
+export type Connection = {
+  code: string
+  snapshot?: Snapshot
+  at: number
+  version: number
+  creating?: boolean
+}
+export type LinkChange = { before?: Connection; after?: Connection }
+const linkKey = 'connection-v1'
+function linkFrom(value?: RecordState | Connection) {
+  return value && 'code' in value ? value : undefined
+}
+function verifyLink(value: RecordState | Connection | undefined, expected?: Connection) {
+  const stored = linkFrom(value)
+  if (stored?.code !== expected?.code || stored?.snapshot?.revision !== expected?.snapshot?.revision)
+    throw Error('同步设置已在另一页面更改，请重新打开。')
+}
+export async function readLink() {
+  const conn = await db()
+  try {
+    return linkFrom(await conn.get('library', linkKey))
+  } finally {
+    conn.close()
+  }
+}
+export async function changeLink({ before, after }: LinkChange) {
+  const conn = await db()
+  try {
+    const tx = conn.transaction('library', 'readwrite')
+    verifyLink(await tx.store.get(linkKey), before)
+    if (after) await tx.store.put(after, linkKey)
+    else await tx.store.delete(linkKey)
+    await tx.done
+    bus?.postMessage('connection')
+  } finally {
+    conn.close()
+  }
+}
 
 export type RecordState = { book: Book; version: number; time: number; action: string }
 interface Database extends DBSchema {
-  library: { key: string; value: RecordState }
+  library: { key: string; value: RecordState | Connection }
   undo: { key: number; value: RecordState }
 }
 const db = () =>
@@ -38,12 +81,13 @@ export async function load() {
       await tx.store.put(state, 'current')
     }
     await tx.done
+    if ('code' in state) throw Error('无效的本机账本')
     return checked(state)
   } finally {
     conn.close()
   }
 }
-export async function save(previous: RecordState, book: Book, action: string) {
+export async function save(previous: RecordState, book: Book, action: string, link?: LinkChange) {
   const record = { book, version: previous.version + 1, time: Date.now(), action }
   checked(record)
   const conn = await db()
@@ -52,8 +96,13 @@ export async function save(previous: RecordState, book: Book, action: string) {
     const store = tx.objectStore('library')
     const history = tx.objectStore('undo')
     const current = await store.get('current')
-    if (!current || current.version !== previous.version)
+    if (!current || 'code' in current || current.version !== previous.version)
       throw Error('另一页面已更新。请先退出编辑并刷新，以免覆盖新账。')
+    if (link) {
+      verifyLink(await store.get(linkKey), link.before)
+      if (link.after) await store.put(link.after, linkKey)
+      else await store.delete(linkKey)
+    }
     if (action !== '切换旅程') {
       await history.put(current, current.version)
       const ids = await history.getAllKeys()
@@ -62,6 +111,7 @@ export async function save(previous: RecordState, book: Book, action: string) {
     await store.put(record, 'current')
     await tx.done
     bus?.postMessage(record.version)
+    if (link) bus?.postMessage('connection')
     return record
   } finally {
     conn.close()

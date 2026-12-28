@@ -15,7 +15,9 @@ import serve
 
 cli = argparse.ArgumentParser()
 cli.add_argument('--engine', choices=['webkit', 'chromium'], default='webkit')
-cli.add_argument('--legacy', type=Path, help='Optional copy of the original 1.1 dist')
+source = cli.add_mutually_exclusive_group()
+source.add_argument('--legacy', type=Path, help='Optional copy of the original 1.1 dist')
+source.add_argument('--from-build', type=Path, help='Test a real automatic update from 1.2 or later')
 cli.add_argument('--natural', action='store_true', help='Exit 1.1 without pressing its update button')
 options = cli.parse_args()
 root = Path(__file__).resolve().parent.parent
@@ -205,12 +207,20 @@ def run(folder):
     global page, broken
     cold = release(folder / 'cold', 'cold')
     first_install(cold)
-    serve.root = options.legacy.resolve() if options.legacy else dist
+    initial = options.legacy or options.from_build or dist
+    serve.root = initial.resolve()
     page = new_page()
     before = seed()
     requests.clear()
     if options.legacy:
         legacy()
+    if options.from_build:
+        assert revision(initial) != revision(dist)
+        serve.root = dist
+        page.evaluate("document.dispatchEvent(new Event('visibilitychange'))")
+        assert_loaded(page, dist)
+        assert state(page) == before
+        print('PASS automatic migration from prior published build with unchanged IndexedDB',flush=True)
     assert_loaded(page, dist)
     assert state(page) == before
     expect(page.locator('.total')).to_have_text('¥125.00')

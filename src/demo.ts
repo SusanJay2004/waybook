@@ -13,7 +13,7 @@ export function sample(): Trip {
     mode: 'friends',
     people: 3,
     budget: 250000,
-    memo: '这是用来试一试的示例旅程。点右上方的「新建」可以开始自己的旅行。',
+    memo: '中午去小町通吃海鲜丼，傍晚在七里滨等日落。',
   }
   const add = (
     day: number,

@@ -1,0 +1,152 @@
+.cloud-panel {
+  gap: 14px;
+}
+.cloud-hero {
+  border-radius: 20px;
+  padding: 20px;
+  min-height: 148px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fffdf5;
+  background:
+    linear-gradient(105deg, #052f31f7 0%, #063b39db 39%, #08332c24 100%),
+    url('/covers/norway.webp') 50% 53% / cover;
+}
+.cloud-hero div,
+.cloud-hero span,
+.cloud-copy strong,
+.cloud-admin button,
+.cloud-progress {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.cloud-hero div {
+  font-size: 10px;
+  letter-spacing: 0.13em;
+  font-weight: 650;
+  color: #d2fae7;
+}
+.cloud-hero strong {
+  font-size: clamp(20px, 5.7vw, 26px);
+  letter-spacing: 0.02em;
+}
+.cloud-hero span {
+  font-size: 12px;
+  color: #eefffa;
+}
+.cloud-copy {
+  padding: 3px 2px;
+  line-height: 1.65;
+}
+.cloud-copy strong {
+  color: var(--forest);
+}
+.cloud-copy p,
+.cloud-confirm p {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+.cloud-confirm,
+.cloud-code,
+.cloud-review {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 17px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.cloud-code {
+  text-align: center;
+}
+.cloud-code canvas {
+  width: min(190px, 100%);
+  aspect-ratio: 1;
+  align-self: center;
+  border-radius: 12px;
+}
+.cloud-code code {
+  user-select: all;
+  -webkit-user-select: all;
+  word-break: break-all;
+  font: 14px/1.55 monospace;
+  padding: 6px 10px;
+  background: var(--white);
+  border-radius: 10px;
+}
+.cloud-code .notice {
+  text-align: left;
+}
+.cloud-admin {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.cloud-admin button {
+  font-size: 13px;
+  min-height: 44px;
+  padding: 3px 6px;
+}
+.cloud-confirm .danger {
+  color: var(--rose);
+}
+.cloud-progress {
+  align-self: center;
+  color: var(--green);
+}
+.cloud-review > div {
+  display: grid;
+  gap: 6px;
+}
+.cloud-review > div button {
+  font-size: 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  text-align: left;
+  background: var(--white);
+}
+.cloud-review > div button[aria-pressed='true'] {
+  color: var(--green);
+  border-color: var(--green);
+  background: var(--wash);
+}
+.cloud-review small {
+  margin-top: 4px;
+}
+.config.needs-attention {
+  position: relative;
+}
+.config.needs-attention:after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  right: 1px;
+  width: 8px;
+  height: 8px;
+  background: var(--warn);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--paper);
+}
+.cloud-caption {
+  display: block;
+  margin: -9px auto 8px;
+  font-size: 12px;
+  color: var(--green);
+  padding: 6px 14px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cloud-progress svg {
+    animation: cloud-turn 1.8s linear infinite;
+  }
+}
+@keyframes cloud-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
